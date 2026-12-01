@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Cloudflare Pages serves this file with HTTP 404 for any path that does not exist (no SPA fallback).
+     Links use __SITE_URL__ (absolute) because this page is served at arbitrary depths; builder.py substitutes it,
+     and drops lines containing it when no site URL is configured. Same CSP as base.html. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'self'">
+<meta name="robots" content="noindex">
+<title>페이지를 찾을 수 없습니다 · 증시흐름</title>
+<link rel="stylesheet" href="__SITE_URL__/css/style.css">
+</head>
+<body>
+<main style="max-width:640px;margin:0 auto;padding:48px 20px;line-height:1.7">
+<h1>페이지를 찾을 수 없습니다 (404)</h1>
+<p>요청한 주소가 없습니다. 주소가 바뀌었거나 잘못 입력되었을 수 있습니다.</p>
+<ul>
+<li><a href="__SITE_URL__/">최신 브리핑 (홈)</a></li>
+<li><a href="__SITE_URL__/archive/">브리핑 아카이브</a></li>
+<li><a href="__SITE_URL__/feed.xml">RSS 피드</a></li>
+<li><a href="__SITE_URL__/data/latest.json">최신 브리핑 JSON</a></li>
+<li><a href="__SITE_URL__/data/index.json">아카이브 목록 JSON</a></li>
+<li><a href="__SITE_URL__/llms.txt">llms.txt (AI 에이전트용 안내)</a></li>
+</ul>
+<p lang="en">Page not found. Machine-readable data lives under <code>/data/</code> (for example <code>/data/latest.json</code>), and the RSS feed is <code>/feed.xml</code>.</p>
+</main>
+</body>
+</html>

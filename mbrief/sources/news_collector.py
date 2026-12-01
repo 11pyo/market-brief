@@ -76,6 +76,16 @@ RSS_FEEDS: list[dict[str, Any]] = [
     {"name": "MarketWatch", "category": "general", "max_age_h": 24, "limit": 15,
      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"},
 
+    # ── TIER 2 (한국): 국내 통신사·경제지 — 한국 독자를 위한 국내 시장·정책 맥락 ──────
+    # 출처 목록(사용자 제공, 2026-11-16 응답 확인)에서 골랐고 2026-12-01 다시 응답을 확인했다.
+    # 미국 시장 뉴스를 밀어내지 않도록 피드당 건수를 낮게 둔다.
+    {"name": "연합뉴스", "category": "general", "max_age_h": 24, "limit": 10,
+     "url": "https://www.yna.co.kr/rss/economy.xml"},
+    {"name": "한국경제", "category": "general", "max_age_h": 24, "limit": 10,
+     "url": "https://www.hankyung.com/feed/economy"},
+    {"name": "매일경제", "category": "general", "max_age_h": 24, "limit": 10,
+     "url": "https://www.mk.co.kr/rss/30100041/"},
+
     # ── TIER 3: 실시간 속보 와이어 (가장 빠르지만 단편적) ──────────────────
     {"name": "FinancialJuice", "category": "wire", "max_age_h": 12, "limit": 40,
      "strip_prefix": "FinancialJuice:",
@@ -157,6 +167,9 @@ async def _fetch_company_news(client: httpx.AsyncClient, symbol: str) -> list[di
         return []
 
 
+_RFC_TZ_COLON_RE = re.compile(r"([+-]\d{2}):(\d{2})$")
+
+
 def _parse_rss_date(date_str: str | None) -> int | None:
     """RSS 날짜 문자열 → Unix timestamp.
 
@@ -166,8 +179,14 @@ def _parse_rss_date(date_str: str | None) -> int | None:
     if not date_str:
         return None
 
+    # 매일경제처럼 RFC 2822 날짜 끝에 "+09:00"(콜론 포함)을 쓰는 피드가 있다. parsedate_to_datetime은
+    # 이를 시간대 없는(naive) 값으로 돌려줘, UTC 서버에서 9시간 미래 기사로 오판한다. "+0900"으로 맞춘다.
+    rfc_candidate = _RFC_TZ_COLON_RE.sub(r"\1\2", date_str.strip())
     try:
-        return int(parsedate_to_datetime(date_str).timestamp())
+        parsed = parsedate_to_datetime(rfc_candidate)
+        if parsed.tzinfo is None:  # [SECURE] 시간대 없는 값을 로컬 시각으로 해석하지 않는다 - 시각 오판 방지
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return int(parsed.timestamp())
     except (TypeError, ValueError):
         pass  # ISO 8601 형식일 수 있으므로 아래에서 재시도
 

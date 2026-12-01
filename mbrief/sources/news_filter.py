@@ -68,6 +68,8 @@ HIGH_PRIORITY = [
     # 기업 이벤트
     "product launch", "announced", "unveil", "revenue beat", "revenue miss",
     "outlook raised", "outlook cut", "layoff", "restructur",
+    # 한국어 기사(국내 RSS)용 핵심어 - 소문자 부분 일치라 한글도 그대로 맞는다
+    "기준금리", "금리 인하", "금리 인상", "한국은행", "환율", "관세", "수출", "물가", "코스피", "반도체",
 ]
 
 MEDIUM_PRIORITY = [
@@ -78,6 +80,7 @@ MEDIUM_PRIORITY = [
     "regulation", "sec", "compliance",
     "outlook", "forecast", "projection", "estimate",
     "korea", "kospi", "samsung", "hyundai", "sk",
+    "코스닥", "삼성전자", "하이닉스", "현대차", "외국인", "증시", "국채", "부동산",
 ]
 
 # 권위 있는 출처 → 가산점 (소문자 부분 일치)
@@ -117,6 +120,10 @@ AUTHORITATIVE_SOURCES: dict[str, float] = {
     "nikkei":               3,
     "south china morning":  3,
     "handelsbla":           3,  # Handelsblatt
+    # TIER 2 (한국) — 국내 통신사·경제지. 글로벌 통신사보다 한 단계 낮게 둔다
+    "연합뉴스":             4,
+    "한국경제":             3,
+    "매일경제":             3,
     # TIER 3 — 실시간 속보 와이어: 가장 빠르지만 단편적·미확인 (+3점)
     "financialjuice":       3,
     "financial juice":      3,

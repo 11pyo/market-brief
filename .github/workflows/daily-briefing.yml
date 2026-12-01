@@ -52,6 +52,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_FREE_API || secrets.GEMINI_API_KEY }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          # 선택: 없으면 한국은행 ECOS 공개 sample 키로 환율 등 앞 10개 지표만 받는다
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
           SITE_URL: "https://market-brief-4ns.pages.dev"
           SITE_NAME: "증시흐름"
           LLM_FALLBACK_PROVIDERS: "gemini"

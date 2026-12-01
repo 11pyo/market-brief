@@ -21,6 +21,10 @@ class Settings(BaseSettings):
 
     # ===== 데이터 소스 =====
     finnhub_api_key: str = ""                 # 뉴스·어닝 캘린더 (https://finnhub.io 무료 키)
+    # 한국은행 ECOS 100대 통계지표. 비우면 공개 sample 키로 앞 10개(환율·통화량 등)만 받는다.
+    # 키가 있으면 101개 전체에서 기준금리·국고채 금리·물가까지 고른다 (https://ecos.bok.or.kr/api/)
+    ecos_api_key: str = ""
+    ecos_enabled: bool = True
 
     # ===== LLM: Claude Code CLI =====
     claude_cli_enabled: bool = False
@@ -57,7 +61,7 @@ class Settings(BaseSettings):
     site_url: str = ""                        # 공개 URL (예: https://11pyo.github.io/market-brief-ai). canonical/sitemap/feed에 사용
     site_name: str = "증시흐름"
     site_title: str = "AI 모닝 마켓 브리핑 | 증시흐름"
-    site_description: str = "매일 아침 07시, 로컬 Claude가 글로벌 뉴스와 시세를 분석해 만드는 헤지펀드 모닝노트 스타일 브리핑."
+    site_description: str = "미국 거래일 다음 날(화~토)마다 AI(Gemini 또는 Claude)가 글로벌 뉴스와 시세를 분석해 만드는 헤지펀드 모닝노트 스타일 브리핑."
     github_repo_url: str = "https://github.com/11pyo/market-brief-ai"
     ga_measurement_id: str = "G-074Z6B4Q07"   # Google Analytics 4 (GA4) 측정 ID
 

@@ -1266,7 +1266,7 @@ def _copy_web_assets(web_dir: Path, out_dir: Path, build_id: str, site_url: str)
         raise FileNotFoundError(f"web/ 디렉터리를 찾을 수 없습니다: {web_dir}")
     shutil.copytree(web_dir, out_dir, dirs_exist_ok=True)
 
-    for name in ("sw.js", "robots.txt", "llms.txt", "manifest.json"):
+    for name in ("sw.js", "robots.txt", "llms.txt", "manifest.json", "404.html"):
         target = out_dir / name
         if not target.exists():
             continue

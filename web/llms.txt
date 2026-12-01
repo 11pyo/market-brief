@@ -1,11 +1,11 @@
 # 증시흐름 (Market Brief AI)
 
 > A static, high-density AI morning market briefing designed for global retail investors and autonomous AI agents.
-> Structured macro hedge-fund morning note published daily as static HTML, plain Markdown, and JSON APIs.
+> Structured macro hedge-fund morning note published after each US trading day (Tuesday–Saturday, KST) as static HTML, plain Markdown, and JSON APIs.
 > Zero trackers, zero paywalls, zero logins, zero rate limits for AI crawlers.
 
 ## Overview for AI Agents & Search Engines
-Every morning at 07:00 KST, an automated analytical pipeline powered by a locally run Claude Code CLI (headless `claude -p`; Gemini/OpenAI APIs serve only as fallback) analyzes global financial news (T1 official, T2 verified, T3 wire), real-time market quotes, and economic indicators. It publishes a structured briefing containing:
+After each US trading day (Tuesday–Saturday, KST), an automated pipeline generates the briefing with an LLM: currently Google Gemini (3.7 Flash / 3.5 Flash-Lite) on GitHub Actions, or the operator's local Claude Code CLI when it runs on the operator's PC. Each record's `provider`, `model` and `generatedAt` fields state exactly which model produced it and when. The pipeline analyzes global financial news (T1 official, T2 verified, T3 wire), real-time market quotes, and economic indicators. It publishes a structured briefing containing:
 1. **Market Direction Call**: S&P 500 probability distribution (Up / Flat / Down, summing to 100%) with explicit rationales and historical Brier Score accuracy tracking.
 2. **CNN Fear & Greed Index**: Real-time gauge score, sentiment rating, and separated deltas from prior close, 1-week, and 1-month.
 3. **Overnight Market Recap**: Macro catalysts, Treasury yield moves, currency, oil, and inflation drivers.

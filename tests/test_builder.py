@@ -998,7 +998,9 @@ CSP_DIRECTIVES = [
 
 def test_every_page_declares_content_security_policy(built):
     pages = read_rendered_pages(built.out_dir)
-    assert len(pages) == 5, sorted(p.name for p in pages)
+    # 홈·아카이브·브리핑 3개 + web/404.html (Cloudflare Pages가 없는 경로에 404로 내보내는 페이지)
+    assert len(pages) == 6, sorted(p.name for p in pages)
+    assert any(p.name == "404.html" for p in pages)
     for path, html in pages.items():
         assert 'http-equiv="Content-Security-Policy"' in html, f"CSP 누락: {path}"
         for directive in CSP_DIRECTIVES:

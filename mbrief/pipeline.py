@@ -25,7 +25,7 @@ from mbrief import marketclock, paths, scorecard, store
 from mbrief.config import settings
 from mbrief.llm import engine, prompts, translate
 from mbrief.schemas import BriefingRecord, MarketBundle, StructuredBriefing
-from mbrief.sources import calendar_service, market_data, news_collector, news_filter
+from mbrief.sources import calendar_service, ecos, market_data, news_collector, news_filter
 from mbrief.timeutil import now_iso, today_date, today_str
 
 logger = logging.getLogger(__name__)
@@ -331,6 +331,9 @@ async def generate(
     # 3) 프롬프트 입력 구성
     step_started = time.time()
     market_text = _market_text(bundle)
+    if not offline and not mock:
+        # 한국은행 ECOS 공식 통계(환율 등). 실패하면 빈 문자열이라 생성은 그대로 진행된다.
+        market_text += await ecos.korea_macro_text()
     clock = _market_clock()
     clock_text = marketclock.format_for_llm(clock)
     logger.info("[Pipeline] 시장 시계: %s | 마지막 세션 %s | 시세=%s",
