@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-01T19:05:21+09:00",
+  "updatedAt": "2026-12-03T01:56:30+09:00",
   "entries": [
+    {
+      "date": "2026-12-01",
+      "briefingId": "2026-12-01-ko-a45bd7",
+      "predicted": "up",
+      "probs": {
+        "up": 55,
+        "flat": 15,
+        "down": 30,
+        "rationaleUp": "국채 금리 하락 안정세와 전일 기술주 중심의 반등 모멘텀이 이어질 경우 추가 상승 가능.",
+        "rationaleFlat": "지정학적 리스크와 다가오는 12월 FOMC 경계감으로 관망세 형성.",
+        "rationaleDown": "대중국 반도체 규제 강화 및 중동 지정학적 충돌 확산 시 차익실현 매물 출회 가능성."
+      },
+      "actual": "flat",
+      "spxChangePercent": -0.0072,
+      "scoredAt": "2026-12-03T01:56:30+09:00",
+      "hit": false,
+      "brier": 1.115
+    },
     {
       "date": "2026-11-27",
       "briefingId": "2026-11-27-ko-fb0a61",
@@ -344,8 +362,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2632,
-  "avgBrier": 0.7584,
-  "sampleSize": 19,
+  "hitRate": 0.25,
+  "avgBrier": 0.7762,
+  "sampleSize": 20,
   "sampleWindow": 30
 }
