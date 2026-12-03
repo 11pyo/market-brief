@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-03T01:56:30+09:00",
+  "updatedAt": "2026-12-04T06:05:47+09:00",
   "entries": [
+    {
+      "date": "2026-12-03",
+      "briefingId": "2026-12-03-ko-7a6db1",
+      "predicted": "down",
+      "probs": {
+        "up": 35,
+        "flat": 25,
+        "down": 40,
+        "rationaleUp": "다우 지수의 견조한 상승세와 전통 가치주 중심의 순환매가 지수 하단을 지지할 경우 상승 전환 가능.",
+        "rationaleFlat": "10년물 금리가 5.07%로 상승한 부담과 엔비디아 청문회발 기술주 약세가 맞물리며 보합권 등락 예상.",
+        "rationaleDown": "엔비디아 발 반도체 규제 리스크 확산과 국채 금리 고공행진이 나스닥 중심의 추가 매물을 유발할 경우 하방 압력 증대."
+      },
+      "actual": "flat",
+      "spxChangePercent": 0.0469,
+      "scoredAt": "2026-12-04T06:05:47+09:00",
+      "hit": false,
+      "brier": 0.845
+    },
     {
       "date": "2026-12-01",
       "briefingId": "2026-12-01-ko-a45bd7",
@@ -362,8 +380,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.25,
-  "avgBrier": 0.7762,
-  "sampleSize": 20,
+  "hitRate": 0.2381,
+  "avgBrier": 0.7795,
+  "sampleSize": 21,
   "sampleWindow": 30
 }
