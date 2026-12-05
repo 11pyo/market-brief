@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-04T19:45:05+09:00",
+  "updatedAt": "2026-12-05T11:59:04+09:00",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "briefingId": "2026-12-04-ko-e0db9b",
+      "predicted": "flat",
+      "probs": {
+        "up": 30,
+        "flat": 40,
+        "down": 30,
+        "rationaleUp": "고용 지표의 견조함이 경제 연착륙 기대감을 뒷받침하며 기술주 매수세가 유입될 경우.",
+        "rationaleFlat": "AI 관련 규제 리스크와 암호화 보안 우려가 시장의 상승 동력을 상쇄하며 관망세가 지속될 경우.",
+        "rationaleDown": "젠슨 황 청문회 결과가 기업 활동에 부정적인 규제로 이어지고 보안 우려가 금융 섹터로 전이될 경우."
+      },
+      "actual": "down",
+      "spxChangePercent": -1.4763,
+      "scoredAt": "2026-12-05T11:59:04+09:00",
+      "hit": false,
+      "brier": 0.74
+    },
     {
       "date": "2026-12-03",
       "briefingId": "2026-12-03-ko-7a6db1",
@@ -380,8 +398,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2381,
-  "avgBrier": 0.7795,
-  "sampleSize": 21,
+  "hitRate": 0.2273,
+  "avgBrier": 0.7777,
+  "sampleSize": 22,
   "sampleWindow": 30
 }

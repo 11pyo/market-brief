@@ -1,0 +1,1178 @@
+{
+  "id": "2026-12-05-ko-93a4b6",
+  "date": "2026-12-05",
+  "lang": "ko",
+  "generatedAt": "2026-12-05T12:00:25+09:00",
+  "provider": "gemini",
+  "model": "gemini-3.7-flash",
+  "generationTimeMs": 79248,
+  "newsCount": 50,
+  "tierCounts": {
+    "t1": 17,
+    "t2": 27,
+    "t3": 6
+  },
+  "headline": "엔비디아 10-Q 제출 연기 및 젠슨 황 의회 청문회 여파에 나스닥 2.39% 급락, VIX 21.67 돌파",
+  "structured": {
+    "headline": "엔비디아 10-Q 제출 연기 및 젠슨 황 의회 청문회 여파에 나스닥 2.39% 급락, VIX 21.67 돌파",
+    "sessionRecap": {
+      "summary": "12월 4일 뉴욕 증시는 엔비디아의 내부통제 중대한 취약점(Material Weakness) 고지와 10-Q 제출 지연 악재로 기술주 중심 투매가 촉발되며 나스닥 24,186.78(-2.39%), S&P 500 7,297.07(-1.48%), 다우 50,760.79(-0.78%)로 일제히 급락 마감했다. 미국 11월 비농업 고용이 -6천 명으로 위축세를 보이고 실업률이 4.0%를 기록했으나, AI 모델의 암호화 해독 우려에 따른 비트코인 급락과 반도체 섹터의 거버넌스 리스크가 투자심리를 급격히 위축시켰다. 공포지수인 VIX는 21.67(+17.45%)로 폭등했고, 안전자산 선호로 금 가격은 온스당 3,820.10달러(+3.31%)로 치솟았으며 미 10년물 국채금리는 5.02%(-5bp)로 반락했다.",
+      "drivers": [
+        "엔비디아(NVDA) 10-Q 보고서 제출 기한 미준수 공시 및 재무보고 내부통제 취약점 인정에 따른 반도체(SMH) 급락",
+        "미국 11월 비농업 고용지표 -6천 명(전월 15만9,215명 대비 위축) 발표 및 실업률 4.0% 기록",
+        "양자 컴퓨팅·AI 암호 해독 리스크 경고에 따른 비트코인(BTC) 44,083달러선 급락(-2.10%) 및 암호화폐 시총 2조 달러 붕괴",
+        "변동성지수 VIX 21.67(+17.45%) 폭등 및 안전자산 금(Gold) 3,820.10달러(+3.31%) 급등",
+        "TSMC의 미국 애리조나 공장 1,000억 달러 추가 투자 발표(총 2,650억 달러) 대비 기술주 전반 차익실현 압력 우세"
+      ]
+    },
+    "overnight": "### 엔비디아, 10-Q 제출 연기 및 젠슨 황 하원 비공개 청문회 녹취록 공개 여파\n엔비디아가 재무보고 내부통제의 중대한 취약점(Material Weakness)을 이유로 미국 증권거래위원회(SEC) 분기보고서(10-Q) 제출 기한을 넘겼다고 공시했다. 간밤 공개된 미 하원 정보위원회 비공개 청문회 녹취록에 따르면 젠슨 황 CEO는 중국 유출 의혹 고객사(Megaspeed) 임원과의 관계 등에 대해 100회 이상 '기억나지 않는다'고 진술한 것으로 확인되면서 반도체 및 빅테크 전반에 거버넌스 충격이 가속화됐다.\n\n### 도널드 트럼프 대통령·하워드 루트닉 상무장관, TSMC 애리조나 기공식 참석\n도널드 트럼프 미국 대통령과 하워드 루트닉 미 상무장관은 TSMC가 애리조나 반도체 생산시설 투자를 기존 대비 1,000억 달러 증액한 총 2,650억 달러 규모로 확대한 기공식에 참석해 연설을 진행했다. 트럼프 대통령은 젠슨 황의 의회 증언과 관련해 '범죄 혐의점은 보이지 않았다'며 의회 조사의 조속한 마무리를 요구했으나, 의회 내 중국 칩 유출 우려 목소리는 가라앉지 않았다.\n\n### AI 암호화 해독 위협 경고 확산에 따른 비트코인 44,000달러선 급락\n미국 정부 당국과 주요 빅테크 기업들이 차세대 AI 및 양자 컴퓨팅 발전에 따른 사이버 암호체계 업그레이드를 공식 촉구하면서 암호화폐 시장 전반에 공포 매도세가 출회됐다. 비트코인은 장중 2년래 최저치인 44,083.64달러(-2.10%)까지 밀려났으며, 전체 암호화폐 시장 시가총액은 2조 달러를 밑돌았다.\n\n### 12월 8~9일 FOMC 금리 결정을 앞둔 매크로 경계감 고조\n미국 11월 고용 지표가 -6천 명 순감으로 집계된 가운데, 시장은 3일 앞으로 다가온 12월 8~9일 FOMC 회의와 점도표(SEP) 발표를 앞두고 연방준비제도의 통화정책 스탠스 확인에 집중하고 있다. 미 10년물 금리는 5.02%로 5bp 내렸으나 주식시장 밸류에이션 부담 완화로 이어지지 못했다.",
+    "keyActors": [
+      {
+        "name": "젠슨 황",
+        "role": "엔비디아 CEO",
+        "action": "미 하원 정보위원회 비공개 청문회에서 중국 스파이 의혹 및 칩 우회 수출 관련 질문에 100회 이상 '기억나지 않는다'고 답변했으며, 직후 10-Q 분기보고서 제출이 연기됐다.",
+        "impact": "엔비디아의 재무통제 불확실성이 불거지며 기술주 매도세를 주도했고 나스닥 지수가 2.39% 급락했다.",
+        "assets": [
+          "NVDA",
+          "SMH",
+          "XLK"
+        ]
+      },
+      {
+        "name": "도널드 트럼프",
+        "role": "미국 대통령",
+        "action": "TSMC 애리조나 2,650억 달러 증액 기공식에 하워드 루트닉 상무장관과 참석해 연설하고, 젠슨 황 청문회에 대해 범죄 혐의점이 없다며 의회 조사의 조기 종결을 요구했다.",
+        "impact": "대규모 반도체 대미 투자 모멘텀을 강조했으나 빅테크 거버넌스 조사에 따른 시장 불안을 완전히 차단하지 못했다.",
+        "assets": [
+          "SMH",
+          "TSM"
+        ]
+      },
+      {
+        "name": "하워드 루트닉",
+        "role": "미국 상무장관",
+        "action": "TSMC 애리조나 반도체 팹 확장 현장에서 대규모 투자 유치 성과를 공식화하고 반도체 공급망 통제 의지를 피력했다.",
+        "impact": "글로벌 파운드리 투자 확대 확인에도 불구하고 반도체 장비 및 하드웨어 섹터의 단기 규제 변동성을 자극했다.",
+        "assets": [
+          "SMH",
+          "XLK"
+        ]
+      }
+    ],
+    "direction": {
+      "up": 15,
+      "flat": 25,
+      "down": 60,
+      "rationaleUp": "11월 비농업 고용 위축(-6천 명)에 따른 12월 FOMC 완화적 피벗 기대와 TSMC 애리조나 투자 유치 모멘텀이 저가 매수세를 유입시킬 수 있다.",
+      "rationaleFlat": "12월 8~9일 FOMC 점도표 발표를 앞둔 관망세 속에 VIX 21.67 레벨에서 하방 경직성을 확보하며 7,280~7,320선 횡보 박스권을 형성할 가능성이 있다.",
+      "rationaleDown": "엔비디아 10-Q 지연 및 젠슨 황 청문회 후폭풍, AI 암호화 위험에 따른 비트코인 급락, VIX 급등(+17.45%)이 겹치며 기술주 추가 청산 압력이 지수를 압도할 확률이 높다."
+    },
+    "sectorLeaders": [
+      {
+        "name": "Healthcare",
+        "etf": "XLV",
+        "reason": "기술주 급락 및 경기 둔화 우려 속에 대표 경기방어주로서 자금 유입이 집중되며 200일선 상단 갭 +14.94%(백분위 94.7, RSI 55.7)의 견고한 모멘텀을 유지하고 있다."
+      },
+      {
+        "name": "Cons. Staples",
+        "etf": "XLP",
+        "reason": "시장 공포지수(Fear 39.8) 진입 속 필수소비재로의 방어적 로테이션이 전개되며 3개월 S&P 대비 상대수익률 +15.69%p, 200일선 갭 백분위 92.4의 강세를 기록했다."
+      },
+      {
+        "name": "사이버보안",
+        "etf": "CIBR",
+        "reason": "정부 및 빅테크의 AI 양자 보안 위험 업그레이드 촉구 발표로 암호화 보안 수요가 부각되며 200일선 상단 갭 +28.79%(RSI 70.0)로 모멘텀 리더십을 발휘하고 있다."
+      }
+    ],
+    "sectorLaggards": [
+      {
+        "name": "반도체",
+        "etf": "SMH",
+        "reason": "엔비디아의 내부통제 결함 인정 및 10-Q 미제출, 중국 우회 수출 의혹 청문회 여파로 200일선 하회폭 -16.35%(백분위 1.3)의 극심한 모멘텀 위축에 직면했다."
+      },
+      {
+        "name": "Technology",
+        "etf": "XLK",
+        "reason": "AI 밸류에이션 피로감과 암호화 기술 리스크 전이로 나스닥 2.39% 급락을 주도하며 200일선 대비 -6.50%(백분위 2.0, RSI 43.2)로 침체 구간에 진입했다."
+      }
+    ],
+    "risks": [
+      {
+        "title": "엔비디아 SEC 10-Q 제출 지연 및 내부통제 취약점 공식화",
+        "detail": "재무제표 오류 발생 위험을 공식 적시함에 따라 회계 감사 불확실성이 지속될 경우 반도체(SMH) 및 나스닥 대형 테크 전반의 멀티플 디레이팅이 불가피하다.",
+        "severity": "high"
+      },
+      {
+        "title": "AI 모델 암호 해독 경고에 따른 가상자산 및 핀테크 유동성 경색",
+        "detail": "비트코인이 44,000달러선까지 후퇴하며 크립토 생태계 담보 청산 위험이 고조될 경우 주식시장 위험자산 선호 심리 전반으로 유동성 위축이 전이될 수 있다.",
+        "severity": "high"
+      },
+      {
+        "title": "12월 8~9일 FOMC 점도표 발표 전 고용 냉각(-6천 명) 해석 대립",
+        "detail": "11월 비농업 고용 순감(-6천 명)이 경기 침체 신호로 작용할지, 연준의 완화적 금리 인하 경로를 열어줄지에 따라 국채 10년물 5.02%선의 변동성이 급증할 수 있다.",
+        "severity": "medium"
+      }
+    ],
+    "trades": [
+      {
+        "asset": "XLV (헬스케어 ETF)",
+        "side": "long",
+        "entry": "148.5~149.2",
+        "target": "154.0",
+        "stop": "146.5",
+        "rr": "1:2.3",
+        "rationale": "시장 VIX 급등(21.67) 및 공포 단계 진입 시 경기방어주 쏠림 심화. 200일선 상단 갭 백분위 94.7로 강력한 랠리 모멘텀 유지 중."
+      },
+      {
+        "asset": "SMH (반도체 ETF)",
+        "side": "short",
+        "entry": "232.0~235.0",
+        "target": "215.0",
+        "stop": "241.5",
+        "rr": "1:2.2",
+        "rationale": "엔비디아 10-Q 미제출과 거버넌스 리스크 지속. 200일선 대비 -16.35% 괴리 및 백분위 1.3의 구조적 모멘텀 붕괴 상태로 기술적 반등 시 매도 전략 유효."
+      },
+      {
+        "asset": "CIBR (사이버보안 ETF)",
+        "side": "long",
+        "entry": "62.5~63.2",
+        "target": "67.5",
+        "stop": "60.8",
+        "rr": "1:2.4",
+        "rationale": "양자 컴퓨팅 및 차세대 AI의 암호 침해 우려에 따른 미국 정부·빅테크의 사이버 방어 업그레이드 수요 촉발. 3개월 상대수익률 +23.31%p 리더십 확인."
+      }
+    ],
+    "dashboard": [
+      {
+        "label": "S&P 500",
+        "value": "7,297.07 (-1.48%)",
+        "comment": "7,300선 붕괴 후 추가 지지선 확인 필요"
+      },
+      {
+        "label": "NASDAQ",
+        "value": "24,186.78 (-2.39%)",
+        "comment": "빅테크 및 반도체 발 매도세 직격탄"
+      },
+      {
+        "label": "미 10년물 금리",
+        "value": "5.02% (-1.06%)",
+        "comment": "고용 부진 속 안전자산 채권 매수세 유입"
+      },
+      {
+        "label": "VIX",
+        "value": "21.67 (+17.45%)",
+        "comment": "20선 상향 돌파하며 단기 공포 구간 진입"
+      },
+      {
+        "label": "Gold",
+        "value": "3,820.10 (+3.31%)",
+        "comment": "지정학 및 빅테크 불안 속 사상 최고치 랠리"
+      },
+      {
+        "label": "WTI 원유",
+        "value": "83.07 (-0.60%)",
+        "comment": "글로벌 경기 둔화 우려 속 83달러선 횡보"
+      },
+      {
+        "label": "비트코인(BTC)",
+        "value": "44,083.64 (-2.10%)",
+        "comment": "암호화 위협 노출에 따른 2년래 최저치 경계"
+      },
+      {
+        "label": "달러 인덱스(DXY)",
+        "value": "104.90 (-0.17%)",
+        "comment": "105선 하회하며 12월 FOMC 대기"
+      }
+    ],
+    "portfolioNote": null
+  },
+  "contentMarkdown": "## PART 1 — 전날 시장 리캡\n\n12월 4일 뉴욕 증시는 엔비디아의 내부통제 중대한 취약점(Material Weakness) 고지와 10-Q 제출 지연 악재로 기술주 중심 투매가 촉발되며 나스닥 24,186.78(-2.39%), S&P 500 7,297.07(-1.48%), 다우 50,760.79(-0.78%)로 일제히 급락 마감했다. 미국 11월 비농업 고용이 -6천 명으로 위축세를 보이고 실업률이 4.0%를 기록했으나, AI 모델의 암호화 해독 우려에 따른 비트코인 급락과 반도체 섹터의 거버넌스 리스크가 투자심리를 급격히 위축시켰다. 공포지수인 VIX는 21.67(+17.45%)로 폭등했고, 안전자산 선호로 금 가격은 온스당 3,820.10달러(+3.31%)로 치솟았으며 미 10년물 국채금리는 5.02%(-5bp)로 반락했다.\n\n**주요 동인**\n- 엔비디아(NVDA) 10-Q 보고서 제출 기한 미준수 공시 및 재무보고 내부통제 취약점 인정에 따른 반도체(SMH) 급락\n- 미국 11월 비농업 고용지표 -6천 명(전월 15만9,215명 대비 위축) 발표 및 실업률 4.0% 기록\n- 양자 컴퓨팅·AI 암호 해독 리스크 경고에 따른 비트코인(BTC) 44,083달러선 급락(-2.10%) 및 암호화폐 시총 2조 달러 붕괴\n- 변동성지수 VIX 21.67(+17.45%) 폭등 및 안전자산 금(Gold) 3,820.10달러(+3.31%) 급등\n- TSMC의 미국 애리조나 공장 1,000억 달러 추가 투자 발표(총 2,650억 달러) 대비 기술주 전반 차익실현 압력 우세\n\n## PART 2 — 밤사이 이벤트 & 핵심 인물\n\n### 엔비디아, 10-Q 제출 연기 및 젠슨 황 하원 비공개 청문회 녹취록 공개 여파\n엔비디아가 재무보고 내부통제의 중대한 취약점(Material Weakness)을 이유로 미국 증권거래위원회(SEC) 분기보고서(10-Q) 제출 기한을 넘겼다고 공시했다. 간밤 공개된 미 하원 정보위원회 비공개 청문회 녹취록에 따르면 젠슨 황 CEO는 중국 유출 의혹 고객사(Megaspeed) 임원과의 관계 등에 대해 100회 이상 '기억나지 않는다'고 진술한 것으로 확인되면서 반도체 및 빅테크 전반에 거버넌스 충격이 가속화됐다.\n\n### 도널드 트럼프 대통령·하워드 루트닉 상무장관, TSMC 애리조나 기공식 참석\n도널드 트럼프 미국 대통령과 하워드 루트닉 미 상무장관은 TSMC가 애리조나 반도체 생산시설 투자를 기존 대비 1,000억 달러 증액한 총 2,650억 달러 규모로 확대한 기공식에 참석해 연설을 진행했다. 트럼프 대통령은 젠슨 황의 의회 증언과 관련해 '범죄 혐의점은 보이지 않았다'며 의회 조사의 조속한 마무리를 요구했으나, 의회 내 중국 칩 유출 우려 목소리는 가라앉지 않았다.\n\n### AI 암호화 해독 위협 경고 확산에 따른 비트코인 44,000달러선 급락\n미국 정부 당국과 주요 빅테크 기업들이 차세대 AI 및 양자 컴퓨팅 발전에 따른 사이버 암호체계 업그레이드를 공식 촉구하면서 암호화폐 시장 전반에 공포 매도세가 출회됐다. 비트코인은 장중 2년래 최저치인 44,083.64달러(-2.10%)까지 밀려났으며, 전체 암호화폐 시장 시가총액은 2조 달러를 밑돌았다.\n\n### 12월 8~9일 FOMC 금리 결정을 앞둔 매크로 경계감 고조\n미국 11월 고용 지표가 -6천 명 순감으로 집계된 가운데, 시장은 3일 앞으로 다가온 12월 8~9일 FOMC 회의와 점도표(SEP) 발표를 앞두고 연방준비제도의 통화정책 스탠스 확인에 집중하고 있다. 미 10년물 금리는 5.02%로 5bp 내렸으나 주식시장 밸류에이션 부담 완화로 이어지지 못했다.\n\n**젠슨 황** (엔비디아 CEO) — 미 하원 정보위원회 비공개 청문회에서 중국 스파이 의혹 및 칩 우회 수출 관련 질문에 100회 이상 '기억나지 않는다'고 답변했으며, 직후 10-Q 분기보고서 제출이 연기됐다.\n영향: 엔비디아의 재무통제 불확실성이 불거지며 기술주 매도세를 주도했고 나스닥 지수가 2.39% 급락했다.\n관련 자산: `NVDA` · `SMH` · `XLK`\n\n**도널드 트럼프** (미국 대통령) — TSMC 애리조나 2,650억 달러 증액 기공식에 하워드 루트닉 상무장관과 참석해 연설하고, 젠슨 황 청문회에 대해 범죄 혐의점이 없다며 의회 조사의 조기 종결을 요구했다.\n영향: 대규모 반도체 대미 투자 모멘텀을 강조했으나 빅테크 거버넌스 조사에 따른 시장 불안을 완전히 차단하지 못했다.\n관련 자산: `SMH` · `TSM`\n\n**하워드 루트닉** (미국 상무장관) — TSMC 애리조나 반도체 팹 확장 현장에서 대규모 투자 유치 성과를 공식화하고 반도체 공급망 통제 의지를 피력했다.\n영향: 글로벌 파운드리 투자 확대 확인에도 불구하고 반도체 장비 및 하드웨어 섹터의 단기 규제 변동성을 자극했다.\n관련 자산: `SMH` · `XLK`\n\n## PART 3 — 오늘의 방향성 확률\n\n📈 상승: 15%\n➡️ 횡보: 25%\n📉 하락: 60%\n\n- **상승**: 11월 비농업 고용 위축(-6천 명)에 따른 12월 FOMC 완화적 피벗 기대와 TSMC 애리조나 투자 유치 모멘텀이 저가 매수세를 유입시킬 수 있다.\n- **횡보**: 12월 8~9일 FOMC 점도표 발표를 앞둔 관망세 속에 VIX 21.67 레벨에서 하방 경직성을 확보하며 7,280~7,320선 횡보 박스권을 형성할 가능성이 있다.\n- **하락**: 엔비디아 10-Q 지연 및 젠슨 황 청문회 후폭풍, AI 암호화 위험에 따른 비트코인 급락, VIX 급등(+17.45%)이 겹치며 기술주 추가 청산 압력이 지수를 압도할 확률이 높다.\n\n## PART 4 — 섹터 리더십\n\n**주도 섹터**\n- Healthcare (XLV) — 기술주 급락 및 경기 둔화 우려 속에 대표 경기방어주로서 자금 유입이 집중되며 200일선 상단 갭 +14.94%(백분위 94.7, RSI 55.7)의 견고한 모멘텀을 유지하고 있다.\n- Cons. Staples (XLP) — 시장 공포지수(Fear 39.8) 진입 속 필수소비재로의 방어적 로테이션이 전개되며 3개월 S&P 대비 상대수익률 +15.69%p, 200일선 갭 백분위 92.4의 강세를 기록했다.\n- 사이버보안 (CIBR) — 정부 및 빅테크의 AI 양자 보안 위험 업그레이드 촉구 발표로 암호화 보안 수요가 부각되며 200일선 상단 갭 +28.79%(RSI 70.0)로 모멘텀 리더십을 발휘하고 있다.\n\n**약세 섹터**\n- 반도체 (SMH) — 엔비디아의 내부통제 결함 인정 및 10-Q 미제출, 중국 우회 수출 의혹 청문회 여파로 200일선 하회폭 -16.35%(백분위 1.3)의 극심한 모멘텀 위축에 직면했다.\n- Technology (XLK) — AI 밸류에이션 피로감과 암호화 기술 리스크 전이로 나스닥 2.39% 급락을 주도하며 200일선 대비 -6.50%(백분위 2.0, RSI 43.2)로 침체 구간에 진입했다.\n\n## PART 5 — 핵심 리스크\n\n- 🔴 **엔비디아 SEC 10-Q 제출 지연 및 내부통제 취약점 공식화** (높음)\n  재무제표 오류 발생 위험을 공식 적시함에 따라 회계 감사 불확실성이 지속될 경우 반도체(SMH) 및 나스닥 대형 테크 전반의 멀티플 디레이팅이 불가피하다.\n- 🔴 **AI 모델 암호 해독 경고에 따른 가상자산 및 핀테크 유동성 경색** (높음)\n  비트코인이 44,000달러선까지 후퇴하며 크립토 생태계 담보 청산 위험이 고조될 경우 주식시장 위험자산 선호 심리 전반으로 유동성 위축이 전이될 수 있다.\n- 🟠 **12월 8~9일 FOMC 점도표 발표 전 고용 냉각(-6천 명) 해석 대립** (중간)\n  11월 비농업 고용 순감(-6천 명)이 경기 침체 신호로 작용할지, 연준의 완화적 금리 인하 경로를 열어줄지에 따라 국채 10년물 5.02%선의 변동성이 급증할 수 있다.\n\n## PART 6 — 트레이드 아이디어\n\n🎯 **XLV (헬스케어 ETF)** 롱\n진입: 148.5~149.2 | 목표: 154.0 | 손절: 146.5 | R/R: 1:2.3\n근거: 시장 VIX 급등(21.67) 및 공포 단계 진입 시 경기방어주 쏠림 심화. 200일선 상단 갭 백분위 94.7로 강력한 랠리 모멘텀 유지 중.\n\n🎯 **SMH (반도체 ETF)** 숏\n진입: 232.0~235.0 | 목표: 215.0 | 손절: 241.5 | R/R: 1:2.2\n근거: 엔비디아 10-Q 미제출과 거버넌스 리스크 지속. 200일선 대비 -16.35% 괴리 및 백분위 1.3의 구조적 모멘텀 붕괴 상태로 기술적 반등 시 매도 전략 유효.\n\n🎯 **CIBR (사이버보안 ETF)** 롱\n진입: 62.5~63.2 | 목표: 67.5 | 손절: 60.8 | R/R: 1:2.4\n근거: 양자 컴퓨팅 및 차세대 AI의 암호 침해 우려에 따른 미국 정부·빅테크의 사이버 방어 업그레이드 수요 촉발. 3개월 상대수익률 +23.31%p 리더십 확인.\n\n## PART 7 — 10초 마켓 대시보드\n\n- **S&P 500**: 7,297.07 (-1.48%) — 7,300선 붕괴 후 추가 지지선 확인 필요\n- **NASDAQ**: 24,186.78 (-2.39%) — 빅테크 및 반도체 발 매도세 직격탄\n- **미 10년물 금리**: 5.02% (-1.06%) — 고용 부진 속 안전자산 채권 매수세 유입\n- **VIX**: 21.67 (+17.45%) — 20선 상향 돌파하며 단기 공포 구간 진입\n- **Gold**: 3,820.10 (+3.31%) — 지정학 및 빅테크 불안 속 사상 최고치 랠리\n- **WTI 원유**: 83.07 (-0.60%) — 글로벌 경기 둔화 우려 속 83달러선 횡보\n- **비트코인(BTC)**: 44,083.64 (-2.10%) — 암호화 위협 노출에 따른 2년래 최저치 경계\n- **달러 인덱스(DXY)**: 104.90 (-0.17%) — 105선 하회하며 12월 FOMC 대기\n",
+  "market": {
+    "updatedAt": "2026-12-05T11:59:03+09:00",
+    "quotes": {
+      "S&P 500": {
+        "price": 7297.0698,
+        "change": -109.3403,
+        "changePercent": -1.4763
+      },
+      "NASDAQ": {
+        "price": 24186.7793,
+        "change": -593.4336,
+        "changePercent": -2.3948
+      },
+      "Dow Jones": {
+        "price": 50760.7891,
+        "change": -399.7422,
+        "changePercent": -0.7813
+      },
+      "US 10Y Yield": {
+        "price": 5.022,
+        "change": -0.054,
+        "changePercent": -1.0638
+      },
+      "Dollar Index (DXY)": {
+        "price": 104.898,
+        "change": -0.183,
+        "changePercent": -0.1742
+      },
+      "Crude Oil (WTI)": {
+        "price": 83.07,
+        "change": -0.5,
+        "changePercent": -0.5983
+      },
+      "VIX": {
+        "price": 21.67,
+        "change": 3.22,
+        "changePercent": 17.4526
+      },
+      "Gold": {
+        "price": 3820.1001,
+        "change": 122.5,
+        "changePercent": 3.313
+      },
+      "EUR/USD": {
+        "price": 1.0813,
+        "change": -0.0002,
+        "changePercent": -0.0216
+      },
+      "BTC/USD": {
+        "price": 44083.6406,
+        "change": -944.7305,
+        "changePercent": -2.0981
+      },
+      "KOSPI": {
+        "price": 5241.5498,
+        "change": -250.5103,
+        "changePercent": -4.5613
+      },
+      "USD/KRW": {
+        "price": 1316.39,
+        "change": -0.52,
+        "changePercent": -0.0395
+      }
+    },
+    "sectors": {
+      "Technology": {
+        "symbol": "XLK",
+        "price": 160.81,
+        "changePercent": -3.71
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "price": 56.45,
+        "changePercent": -0.28
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "price": 62.91,
+        "changePercent": 0.11
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "price": 185.38,
+        "changePercent": 1.57
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "price": 170.65,
+        "changePercent": -0.96
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "price": 119.95,
+        "changePercent": -0.25
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "price": 92.62,
+        "changePercent": 1.2
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "price": 108.03,
+        "changePercent": -0.55
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "price": 52.59,
+        "changePercent": 0.75
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "price": 44.36,
+        "changePercent": 1.07
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "price": 44.41,
+        "changePercent": -0.09
+      }
+    },
+    "fearGreed": {
+      "score": 39.8,
+      "rating": "fear",
+      "rating_ko": "fear",
+      "color": "#eab308",
+      "previous_close": 47.1,
+      "previous_1week": 29.5,
+      "previous_1month": 34.2,
+      "timestamp": "2026-12-04T23:59:54+00:00"
+    },
+    "calendar": {
+      "economic": [],
+      "earnings": [],
+      "fomc": [
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": true,
+          "isLive": false,
+          "daysUntil": -39
+        },
+        {
+          "start": "2026-12-08",
+          "end": "2026-12-09",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 3
+        },
+        {
+          "start": "2027-01-26",
+          "end": "2027-01-27",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 52
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-17",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 101
+        },
+        {
+          "start": "2027-04-27",
+          "end": "2027-04-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 143
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-09",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 185
+        },
+        {
+          "start": "2027-07-27",
+          "end": "2027-07-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 234
+        }
+      ],
+      "indicators": [
+        {
+          "series": "CES0000000001",
+          "label": "비농업 고용 (Nonfarm Payrolls)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "level",
+          "value": 159209.0,
+          "prevValue": 159215.0,
+          "display": -6.0,
+          "displayUnit": "천명",
+          "isDelta": true,
+          "changeNote": "이전 159215 → 159209",
+          "direction": "down"
+        },
+        {
+          "series": "LNS14000000",
+          "label": "실업률 (Unemployment Rate)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "rate",
+          "value": 4.0,
+          "prevValue": 4.1,
+          "display": 4.0,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 4.1 → 4",
+          "direction": "down"
+        },
+        {
+          "series": "CUUR0000SA0",
+          "label": "소비자물가 CPI",
+          "impact": "high",
+          "period": "2026 October",
+          "kind": "index",
+          "value": 337.511,
+          "prevValue": 336.94,
+          "display": 0.17,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 336.94 → 337.511",
+          "direction": "up"
+        },
+        {
+          "series": "CUUR0000SA0L1E",
+          "label": "근원 CPI (Core CPI)",
+          "impact": "high",
+          "period": "2026 October",
+          "kind": "index",
+          "value": 339.921,
+          "prevValue": 339.287,
+          "display": 0.19,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 339.287 → 339.921",
+          "direction": "up"
+        },
+        {
+          "series": "WPUFD4",
+          "label": "생산자물가 PPI",
+          "impact": "high",
+          "period": "2026 October",
+          "kind": "index",
+          "value": 160.248,
+          "prevValue": 159.535,
+          "display": 0.45,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 159.535 → 160.248",
+          "direction": "up"
+        },
+        {
+          "series": "PRS85006092",
+          "label": "비농업 생산성 (Nonfarm Productivity)",
+          "impact": "high",
+          "period": "2026 3rd Quarter",
+          "kind": "pct",
+          "value": 3.6,
+          "prevValue": 2.1,
+          "display": 3.6,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 2.1 → 3.6",
+          "direction": "up"
+        },
+        {
+          "series": "PRS85006112",
+          "label": "단위노동비용 (Unit Labor Costs)",
+          "impact": "medium",
+          "period": "2026 3rd Quarter",
+          "kind": "pct",
+          "value": -0.7,
+          "prevValue": 1.9,
+          "display": -0.7,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 1.9 → -0.7",
+          "direction": "down"
+        },
+        {
+          "series": "CES0500000003",
+          "label": "시간당 평균임금 (Avg Hourly Earnings)",
+          "impact": "medium",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 38.1,
+          "prevValue": 38.02,
+          "display": 0.21,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 38.02 → 38.1",
+          "direction": "up"
+        },
+        {
+          "series": "LNS11300000",
+          "label": "경제활동참가율 (Participation Rate)",
+          "impact": "medium",
+          "period": "2026 November",
+          "kind": "rate",
+          "value": 61.8,
+          "prevValue": 61.9,
+          "display": 61.8,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 61.9 → 61.8",
+          "direction": "down"
+        }
+      ]
+    },
+    "chartKeys": [
+      "btc_1d",
+      "btc_1mo",
+      "btc_5d",
+      "dow_1d",
+      "dow_1mo",
+      "dow_5d",
+      "dxy_1d",
+      "dxy_1mo",
+      "dxy_5d",
+      "eurusd_1d",
+      "eurusd_1mo",
+      "eurusd_5d",
+      "gold_1d",
+      "gold_1mo",
+      "gold_5d",
+      "kospi_1d",
+      "kospi_1mo",
+      "kospi_5d",
+      "nasdaq_1d",
+      "nasdaq_1mo",
+      "nasdaq_5d",
+      "sp500_1d",
+      "sp500_1mo",
+      "sp500_5d",
+      "us10y_1d",
+      "us10y_1mo",
+      "us10y_5d",
+      "usdkrw_1d",
+      "usdkrw_1mo",
+      "usdkrw_5d",
+      "vix_1d",
+      "vix_1mo",
+      "vix_5d",
+      "wti_1d",
+      "wti_1mo",
+      "wti_5d"
+    ],
+    "sectorHeat": {
+      "Technology": {
+        "symbol": "XLK",
+        "name": "Technology",
+        "group": "sector",
+        "gapPct": -6.5,
+        "gapPercentile": 2.0,
+        "rsi14": 43.2,
+        "rel3m": -8.57,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "name": "Financials",
+        "group": "sector",
+        "gapPct": 4.63,
+        "gapPercentile": 58.3,
+        "rsi14": 48.4,
+        "rel3m": 2.97,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "name": "Energy",
+        "group": "sector",
+        "gapPct": 5.51,
+        "gapPercentile": 23.2,
+        "rsi14": 48.8,
+        "rel3m": 4.25,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "name": "Healthcare",
+        "group": "sector",
+        "gapPct": 14.94,
+        "gapPercentile": 94.7,
+        "rsi14": 55.7,
+        "rel3m": 14.0,
+        "label": "hot",
+        "sampleDays": 302
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "group": "sector",
+        "gapPct": -1.03,
+        "gapPercentile": 15.2,
+        "rsi14": 56.6,
+        "rel3m": 3.09,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "name": "Cons. Discretionary",
+        "group": "sector",
+        "gapPct": 4.16,
+        "gapPercentile": 67.2,
+        "rsi14": 55.0,
+        "rel3m": 10.08,
+        "label": "warm",
+        "sampleDays": 302
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "name": "Cons. Staples",
+        "group": "sector",
+        "gapPct": 9.62,
+        "gapPercentile": 92.4,
+        "rsi14": 60.0,
+        "rel3m": 15.69,
+        "label": "hot",
+        "sampleDays": 302
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "name": "Communication",
+        "group": "sector",
+        "gapPct": -2.87,
+        "gapPercentile": 20.2,
+        "rsi14": 52.9,
+        "rel3m": 2.21,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "name": "Materials",
+        "group": "sector",
+        "gapPct": 3.31,
+        "gapPercentile": 34.8,
+        "rsi14": 57.6,
+        "rel3m": 6.21,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "group": "sector",
+        "gapPct": 2.87,
+        "gapPercentile": 51.3,
+        "rsi14": 58.8,
+        "rel3m": 7.29,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "group": "sector",
+        "gapPct": 1.18,
+        "gapPercentile": 34.8,
+        "rsi14": 62.2,
+        "rel3m": 9.31,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "반도체": {
+        "symbol": "SMH",
+        "name": "반도체",
+        "group": "theme",
+        "gapPct": -16.35,
+        "gapPercentile": 1.3,
+        "rsi14": 42.7,
+        "rel3m": -16.8,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "소프트웨어": {
+        "symbol": "IGV",
+        "name": "소프트웨어",
+        "group": "theme",
+        "gapPct": 6.09,
+        "gapPercentile": 65.6,
+        "rsi14": 51.4,
+        "rel3m": 1.97,
+        "label": "warm",
+        "sampleDays": 302
+      },
+      "클라우드": {
+        "symbol": "SKYY",
+        "name": "클라우드",
+        "group": "theme",
+        "gapPct": 9.63,
+        "gapPercentile": 57.6,
+        "rsi14": 52.8,
+        "rel3m": 0.63,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "데이터센터 인프라": {
+        "symbol": "DTCR",
+        "name": "데이터센터 인프라",
+        "group": "theme",
+        "gapPct": -13.34,
+        "gapPercentile": 2.6,
+        "rsi14": 43.7,
+        "rel3m": -10.19,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "사이버보안": {
+        "symbol": "CIBR",
+        "name": "사이버보안",
+        "group": "theme",
+        "gapPct": 28.79,
+        "gapPercentile": 89.1,
+        "rsi14": 70.0,
+        "rel3m": 23.31,
+        "label": "hot",
+        "sampleDays": 302
+      },
+      "인터넷 플랫폼": {
+        "symbol": "FDN",
+        "name": "인터넷 플랫폼",
+        "group": "theme",
+        "gapPct": -1.65,
+        "gapPercentile": 24.8,
+        "rsi14": 49.5,
+        "rel3m": -3.58,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "AI": {
+        "symbol": "AIQ",
+        "name": "AI",
+        "group": "theme",
+        "gapPct": -5.0,
+        "gapPercentile": 3.6,
+        "rsi14": 45.8,
+        "rel3m": -6.99,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "바이오텍": {
+        "symbol": "XBI",
+        "name": "바이오텍",
+        "group": "theme",
+        "gapPct": 13.49,
+        "gapPercentile": 24.5,
+        "rsi14": 63.9,
+        "rel3m": 5.88,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "방산·항공우주": {
+        "symbol": "ITA",
+        "name": "방산·항공우주",
+        "group": "theme",
+        "gapPct": -2.8,
+        "gapPercentile": 20.2,
+        "rsi14": 59.9,
+        "rel3m": 2.87,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "지역은행": {
+        "symbol": "KRE",
+        "name": "지역은행",
+        "group": "theme",
+        "gapPct": -5.38,
+        "gapPercentile": 0.3,
+        "rsi14": 31.0,
+        "rel3m": -5.33,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "주택건설": {
+        "symbol": "ITB",
+        "name": "주택건설",
+        "group": "theme",
+        "gapPct": 1.49,
+        "gapPercentile": 68.9,
+        "rsi14": 53.4,
+        "rel3m": 7.81,
+        "label": "warm",
+        "sampleDays": 302
+      },
+      "금광": {
+        "symbol": "GDX",
+        "name": "금광",
+        "group": "theme",
+        "gapPct": -5.79,
+        "gapPercentile": 21.5,
+        "rsi14": 54.9,
+        "rel3m": -11.06,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "우라늄·원자력": {
+        "symbol": "URA",
+        "name": "우라늄·원자력",
+        "group": "theme",
+        "gapPct": -31.93,
+        "gapPercentile": 4.0,
+        "rsi14": 44.3,
+        "rel3m": -29.12,
+        "label": "cold",
+        "sampleDays": 302
+      }
+    },
+    "sectorValuation": {
+      "Technology": {
+        "symbol": "XLK",
+        "name": "Technology",
+        "group": "sector",
+        "trailingPE": 24.74,
+        "priceToBook": 1.08,
+        "dividendYield": 0.0052,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "name": "Financials",
+        "group": "sector",
+        "trailingPE": 16.03,
+        "priceToBook": 1.66,
+        "dividendYield": 0.0145,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "name": "Energy",
+        "group": "sector",
+        "trailingPE": 13.87,
+        "priceToBook": 1.21,
+        "dividendYield": 0.0245,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "name": "Healthcare",
+        "group": "sector",
+        "trailingPE": 31.7,
+        "priceToBook": 1.46,
+        "dividendYield": 0.0139,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "group": "sector",
+        "trailingPE": 26.92,
+        "priceToBook": 1.73,
+        "dividendYield": 0.0113,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "name": "Cons. Discretionary",
+        "group": "sector",
+        "trailingPE": 25.08,
+        "priceToBook": 0.71,
+        "dividendYield": 0.0078,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "name": "Cons. Staples",
+        "group": "sector",
+        "trailingPE": 26.58,
+        "priceToBook": 1.36,
+        "dividendYield": 0.0241,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "name": "Communication",
+        "group": "sector",
+        "trailingPE": 15.61,
+        "priceToBook": null,
+        "dividendYield": 0.0126,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "name": "Materials",
+        "group": "sector",
+        "trailingPE": 23.83,
+        "priceToBook": 0.66,
+        "dividendYield": 0.0166,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "group": "sector",
+        "trailingPE": 30.99,
+        "priceToBook": null,
+        "dividendYield": 0.033,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "group": "sector",
+        "trailingPE": 18.47,
+        "priceToBook": 0.69,
+        "dividendYield": 0.0278,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "반도체": {
+        "symbol": "SMH",
+        "name": "반도체",
+        "group": "theme",
+        "trailingPE": 28.66,
+        "priceToBook": null,
+        "dividendYield": 0.0025,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "소프트웨어": {
+        "symbol": "IGV",
+        "name": "소프트웨어",
+        "group": "theme",
+        "trailingPE": 30.63,
+        "priceToBook": 0.25,
+        "dividendYield": 0.0002,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "클라우드": {
+        "symbol": "SKYY",
+        "name": "클라우드",
+        "group": "theme",
+        "trailingPE": 24.63,
+        "priceToBook": null,
+        "dividendYield": 0.0,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "데이터센터 인프라": {
+        "symbol": "DTCR",
+        "name": "데이터센터 인프라",
+        "group": "theme",
+        "trailingPE": 22.31,
+        "priceToBook": null,
+        "dividendYield": 0.0106,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "사이버보안": {
+        "symbol": "CIBR",
+        "name": "사이버보안",
+        "group": "theme",
+        "trailingPE": 33.09,
+        "priceToBook": null,
+        "dividendYield": 0.0039,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "인터넷 플랫폼": {
+        "symbol": "FDN",
+        "name": "인터넷 플랫폼",
+        "group": "theme",
+        "trailingPE": 22.18,
+        "priceToBook": null,
+        "dividendYield": 0.0,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "AI": {
+        "symbol": "AIQ",
+        "name": "AI",
+        "group": "theme",
+        "trailingPE": 19.78,
+        "priceToBook": null,
+        "dividendYield": 0.0008,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "바이오텍": {
+        "symbol": "XBI",
+        "name": "바이오텍",
+        "group": "theme",
+        "trailingPE": null,
+        "priceToBook": null,
+        "dividendYield": 0.0034,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "방산·항공우주": {
+        "symbol": "ITA",
+        "name": "방산·항공우주",
+        "group": "theme",
+        "trailingPE": 30.07,
+        "priceToBook": null,
+        "dividendYield": 0.0026,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "지역은행": {
+        "symbol": "KRE",
+        "name": "지역은행",
+        "group": "theme",
+        "trailingPE": 11.3,
+        "priceToBook": null,
+        "dividendYield": 0.0232,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "주택건설": {
+        "symbol": "ITB",
+        "name": "주택건설",
+        "group": "theme",
+        "trailingPE": 16.13,
+        "priceToBook": null,
+        "dividendYield": 0.0131,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "금광": {
+        "symbol": "GDX",
+        "name": "금광",
+        "group": "theme",
+        "trailingPE": 12.87,
+        "priceToBook": null,
+        "dividendYield": 0.0081,
+        "pePercentile": null,
+        "recordedDays": 31
+      },
+      "우라늄·원자력": {
+        "symbol": "URA",
+        "name": "우라늄·원자력",
+        "group": "theme",
+        "trailingPE": 19.17,
+        "priceToBook": null,
+        "dividendYield": 0.0698,
+        "pePercentile": null,
+        "recordedDays": 31
+      }
+    }
+  },
+  "topNews": [
+    {
+      "headline": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "time": "2026-12-04 21:30 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "source": "ECB",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "time": "2026-12-04 08:15 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Major Economic Indicators Latest Numbers",
+      "source": "US Bureau of Labor Statistics",
+      "tier": 1,
+      "url": "https://www.bls.gov/bls/",
+      "time": "2026-12-04 13:31 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus",
+      "source": "Yahoo Finance S&P 500",
+      "tier": 2,
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+      "time": "2026-12-04 22:58 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "time": "2026-12-04 22:03 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "time": "2026-12-04 22:49 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "time": "2026-12-04 21:24 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "source": "CNBC Economy",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04 13:57 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Week Ahead: Central Bank Mania, Bitcoin Tanks, Nvidia Punches Equities in The Gut - FJElite",
+      "source": "FinancialJuice",
+      "tier": 3,
+      "url": "https://www.financialjuice.com/News/9881021/Week-Ahead-Central-Bank-Mania-Bitcoin-Tanks-Nvidia-Punches-Equities-in-The-Gut---FJElite.aspx?xy=rss",
+      "time": "2026-12-05 00:27 UTC",
+      "category": "wire"
+    },
+    {
+      "headline": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "time": "2026-12-01 21:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "source": "ECB",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "time": "2026-12-04 13:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "source": "Bank of Japan",
+      "tier": 1,
+      "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "time": "2026-12-04 07:00 UTC",
+      "category": "official"
+    }
+  ],
+  "translatedFrom": null
+}
