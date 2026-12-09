@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-08T16:13:22+09:00",
+  "updatedAt": "2026-12-09T14:59:40+09:00",
   "entries": [
+    {
+      "date": "2026-12-08",
+      "briefingId": "2026-12-08-ko-b5b0a4",
+      "predicted": "down",
+      "probs": {
+        "up": 30,
+        "flat": 20,
+        "down": 50,
+        "rationaleUp": "선물 시장에서의 저가 매수세 유입과 기술주 반발 매수 기대감이 일부 지수 방어를 시도할 수 있다.",
+        "rationaleFlat": "FOMC 회의 결과와 금리 결정 발표를 앞두고 투자자들이 극도의 관망세를 보일 가능성이 높다.",
+        "rationaleDown": "AI 거품론 및 앤트로픽의 성장 둔화 경고, 테슬라와 엔비디아발 악재가 해소되지 않아 하방 압력이 우세하다."
+      },
+      "actual": "up",
+      "spxChangePercent": 0.4778,
+      "scoredAt": "2026-12-09T14:59:40+09:00",
+      "hit": false,
+      "brier": 0.78
+    },
     {
       "date": "2026-12-04",
       "briefingId": "2026-12-04-ko-e0db9b",
@@ -398,8 +416,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2273,
-  "avgBrier": 0.7777,
-  "sampleSize": 22,
+  "hitRate": 0.2174,
+  "avgBrier": 0.7778,
+  "sampleSize": 23,
   "sampleWindow": 30
 }
