@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-09T14:59:40+09:00",
+  "updatedAt": "2026-12-12T20:20:12+09:00",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "briefingId": "2026-12-09-ko-800404",
+      "predicted": "flat",
+      "probs": {
+        "up": 25,
+        "flat": 45,
+        "down": 30,
+        "rationaleUp": "11월 비농업 고용 위축(-6천명)에 따른 Fed의 비둘기파적 점도표(SEP) 제시 및 트럼프 행정부의 금리 인하 압박이 부각될 경우 안도 랠리 가능성이 있다.",
+        "rationaleFlat": "FOMC 금리 결정(25bp 인상 유력)과 파월 의장의 기자회견을 앞두고 미 10년물 금리가 5.00% 부근에서 묶이면서 짙은 관망세가 우세할 전망이다.",
+        "rationaleDown": "실제 25bp 금리 인상이 단행되고 엔비디아 대중 밀수출 기소 및 S&P 신용등급 재검토 악재로 대형 테크주 매도세가 출회될 경우 지수 낙폭이 확대될 수 있다."
+      },
+      "actual": "flat",
+      "spxChangePercent": 0.2892,
+      "scoredAt": "2026-12-12T20:20:12+09:00",
+      "hit": true,
+      "brier": 0.455
+    },
     {
       "date": "2026-12-08",
       "briefingId": "2026-12-08-ko-b5b0a4",
@@ -416,8 +434,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2174,
-  "avgBrier": 0.7778,
-  "sampleSize": 23,
+  "hitRate": 0.25,
+  "avgBrier": 0.7644,
+  "sampleSize": 24,
   "sampleWindow": 30
 }

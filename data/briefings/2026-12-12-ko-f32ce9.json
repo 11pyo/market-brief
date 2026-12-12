@@ -1,0 +1,1180 @@
+{
+  "id": "2026-12-12-ko-f32ce9",
+  "date": "2026-12-12",
+  "lang": "ko",
+  "generatedAt": "2026-12-12T20:21:23+09:00",
+  "provider": "gemini",
+  "model": "gemini-3.7-flash",
+  "generationTimeMs": 68799,
+  "newsCount": 50,
+  "tierCounts": {
+    "t1": 15,
+    "t2": 29,
+    "t3": 6
+  },
+  "headline": "트럼프-푸틴 휴전 합의와 브로드컴 호실적 속 10년물 4.88% 안착, 나스닥 1.06% 반등",
+  "structured": {
+    "headline": "트럼프-푸틴 휴전 합의와 브로드컴 호실적 속 10년물 4.88% 안착, 나스닥 1.06% 반등",
+    "sessionRecap": {
+      "summary": "12월 11일(금) 뉴욕 증시는 브로드컴 호실적에 따른 대형 기술주 반등과 국채금리 안정세에 힘입어 혼조세로 마감했습니다. S&P 500은 7,066.17(+0.29%), 나스닥은 23,587.96(+1.06%) 상승한 반면, 다우 지수는 48,993.88(-0.29%) 하락했습니다. 연준 위원들의 추가 금리 인상 발언에도 불구하고 유가 급락과 10년물 금리 하락이 지수 하단을 지지했습니다.",
+      "drivers": [
+        "브로드컴(AVGO) 4분기 매출 354억 달러 달성 및 AI 가이던스 상향으로 나스닥 +1.06% 견인",
+        "미 10년물 국채금리 4.88% 기록(-5bp) 및 WTI 원유 배럴당 77.20달러(-3.27%) 급락",
+        "미 11월 비농업 고용 -6,000명 감소 및 실업률 4.0% 기록으로 경기 둔화 우려와 금리 하락 압력 공존",
+        "연준 크리스토퍼 월러·리사 쿡 이사의 추가 금리 인상 시사 발언으로 금융 섹터 및 다우 지수 약세"
+      ]
+    },
+    "overnight": "**도널드 트럼프 미국 대통령, 푸틴과 '홀리데이 휴전' 합의 및 3,404명 포로 교환 발표**\n도널드 트럼프 미국 대통령은 블라디미르 푸틴 러시아 대통령과의 통화를 통해 우크라이나 전쟁 관련 '홀리데이 휴전'과 3,404명 규모의 포로 교환에 합의했다고 발표했습니다. 지정학적 긴장 완화 기대감이 형성되며 국제유가(WTI)는 77.20달러로 3.27% 급락했고, 안전자산 선호가 완화되며 VIX 지수는 23.25로 11.43% 하락했습니다.\n\n**연준 매파 위원들의 추가 금리 인상 경고 및 백악관과의 갈등 고조**\n크리스토퍼 월러 연준 이사와 리사 쿡 이사가 잇따라 추가 금리 인상 필요성을 제기했습니다. 월러 이사는 트럼프 대통령의 금리 인하 요구 이메일을 읽고 즉시 삭제했다고 밝혔으며, 쿡 이사는 백악관 청문회를 '기습 공격'이라 규정하고 불참을 선언했습니다. 오스탄 굴스비 시카고 연은 총재 역시 AI 인프라 구축과 서비스 물가 상승세를 경고하며 고금리 장기화 우려를 자극했습니다.\n\n**브로드컴 호실적 주도 속 엔비디아(NVDA) 조사 논란 지속**\n브로드컴이 회계연도 4분기 매출 354억 달러를 발표하고 배당을 인상하며 기술주 전반의 투심을 개선했습니다. 반면 엔비디아는 분기 보고서(10-Q) 제출 지연과 칩 우회 수출 방지 정책 변경 여파로 트럼프 행정부의 젠슨 황 CEO 복귀 개입 의혹에 대한 조사가 확대되고 있습니다.\n\n**트럼프 사이버 보안 행정명령 서명 및 빅테크 보안 리스크 부각**\n트럼프 대통령은 각 주 정부를 겨냥한 AI 기반 사이버 공격 증가에 대응해 연방 차원의 사이버 보안 전면 검토를 명령했습니다. 마이크로소프트 창업자 빌 게이츠 역시 AI 확산에 따라 매주 대규모 사이버 공격이 발생할 수 있다고 경고하면서 사이버 보안 섹터가 방어적 대안으로 부각되고 있습니다.",
+    "keyActors": [
+      {
+        "name": "도널드 트럼프",
+        "role": "미국 대통령",
+        "action": "푸틴 러시아 대통령과 종전 논의 및 3,404명 포로 교환 합의를 발표하고, 사이버 보안 행정명령 서명",
+        "impact": "지정학 리스크 완화 기대로 WTI 유가 3.27% 하락, VIX 지수 11.43% 하락 견인",
+        "assets": [
+          "WTI",
+          "USO",
+          "VIX"
+        ]
+      },
+      {
+        "name": "크리스토퍼 월러",
+        "role": "Fed 이사",
+        "action": "트럼프 대통령의 금리 인하 압박 이메일을 무시하며 연준의 독립성을 강조하고 추가 금리 인상 가능성 제기",
+        "impact": "10년물 금리 하방 경직성 형성 및 지역은행(KRE) 등 금융주 투자심리 위축",
+        "assets": [
+          "TLT",
+          "KRE",
+          "XLF"
+        ]
+      },
+      {
+        "name": "리사 쿡",
+        "role": "Fed 이사",
+        "action": "백악관 청문회 참석을 거부하며 인플레이션 통제를 위해 추가 금리 인상이 필요함을 역설",
+        "impact": "연준과 행정부 간 갈등 심화로 통화정책 불확실성 지속",
+        "assets": [
+          "DXY",
+          "TLT"
+        ]
+      },
+      {
+        "name": "젠슨 황",
+        "role": "NVIDIA CEO",
+        "action": "칩 우회 공급 차단 방침을 추진 중인 가운데 분기 보고서 지연 관련 정관계 조사 확산",
+        "impact": "반도체 섹터 내 차별화 발생, 브로드컴 급등 속 엔비디아 밸류에이션 변동성 확대",
+        "assets": [
+          "NVDA",
+          "SMH",
+          "XLK"
+        ]
+      }
+    ],
+    "direction": {
+      "up": 45,
+      "flat": 35,
+      "down": 20,
+      "rationaleUp": "브로드컴의 354억 달러 호실적과 AI 가이던스 상향, 트럼프-푸틴의 휴전 합의로 인한 유가 급락 및 VIX 23.25 안착이 대형 기술주 중심의 반등 모멘텀을 형성하고 있습니다.",
+      "rationaleFlat": "11월 고용 지표 부진(-6천명)에 따른 경기 둔화 우려와 월러·쿡 이사의 추가 금리 인상 매파 발언이 맞물리며 지수 상단이 제한될 가능성이 높습니다.",
+      "rationaleDown": "연준과 행정부의 갈등 격화, 엔비디아 분기 보고서 지연 조사 확산이 위험자산 전반의 투심을 재차 위축시킬 경우 하락 전환할 수 있습니다."
+    },
+    "sectorLeaders": [
+      {
+        "name": "사이버보안",
+        "etf": "CIBR",
+        "reason": "트럼프 행정부의 연방 사이버 보안 전면 검토 명령과 빌 게이츠의 공격 경고로 200일선 이격률 +21.03%의 강한 모멘텀 유지."
+      },
+      {
+        "name": "필수소비재",
+        "etf": "XLP",
+        "reason": "극단적 공포 국면(F&G 24.5)에서 3개월 대비 S&P 대비 초과수익률 +13.72%p를 기록하며 방어적 자금 유입 지속."
+      },
+      {
+        "name": "헬스케어",
+        "etf": "XLV",
+        "reason": "금리 불확실성 속에서 200일선 대비 +10.81% 상회하며 3개월간 시장 대비 +14.66%p의 견고한 아웃퍼폼 흐름 기록."
+      }
+    ],
+    "sectorLaggards": [
+      {
+        "name": "에너지",
+        "etf": "XLE",
+        "reason": "우크라이나 휴전 협상 및 하원의 대이란 전쟁 억제 표결로 WTI가 배럴당 77.20달러(-3.27%)로 급락하며 200일선 이격 최하위권(0.3 백분위) 기록."
+      },
+      {
+        "name": "지역은행",
+        "etf": "KRE",
+        "reason": "월러·쿡 이사의 추가 금리 인상 발언과 RSI 19.7의 과매도 상태 속 연준의 상업은행 직원 제재 이슈로 투심 극도 위축."
+      }
+    ],
+    "risks": [
+      {
+        "title": "연준 주요 위원들의 기습 추가 금리 인상 경고",
+        "detail": "월러와 쿡 이사가 인플레이션 경계를 이유로 추가 인상을 언급하면서 국채금리 재상승 및 밸류에이션 부담이 가중될 위험이 큽니다.",
+        "severity": "high"
+      },
+      {
+        "title": "엔비디아 회계 보고서 지연 및 행정부 개입 의혹 조사",
+        "detail": "엔비디아의 분기 10-Q 제출 지연과 칩 공급망 정책 변화가 AI 및 반도체 섹터 전반의 신뢰성 충격으로 번질 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "title": "중동 해상 봉쇄 관련 지정학적 돌발 충돌",
+        "detail": "미국의 대이란 해상 봉쇄 움직임이 테헤란의 반발을 유발해 급락한 유가가 재반등할 경우 스태그플레이션 우려가 자극될 수 있습니다.",
+        "severity": "medium"
+      }
+    ],
+    "trades": [
+      {
+        "asset": "CIBR (사이버보안 ETF)",
+        "side": "long",
+        "entry": "68.50~69.20",
+        "target": "74.50",
+        "stop": "66.80",
+        "rr": "1:2.4",
+        "rationale": "트럼프의 사이버 보안 행정명령과 엔터프라이즈 보안 지출 증대로 200일선 갭 백분위 69.9를 유지하며 섹터 수급 유입 중."
+      },
+      {
+        "asset": "XLE (에너지 ETF)",
+        "side": "short",
+        "entry": "86.50~87.20",
+        "target": "80.50",
+        "stop": "89.30",
+        "rr": "1:2.5",
+        "rationale": "우크라이나 포로 교환 및 휴전 합의로 WTI 77.20달러 급락(-3.27%), 200일선 이격 백분위 0.3으로 하향 압력 극대화."
+      }
+    ],
+    "dashboard": [
+      {
+        "label": "S&P 500",
+        "value": "7,066.17 (+0.29%)",
+        "comment": "7,000선 안착 여부 및 반등 추세 확인"
+      },
+      {
+        "label": "나스닥",
+        "value": "23,587.96 (+1.06%)",
+        "comment": "브로드컴 호실적發 AI 모멘텀 주도"
+      },
+      {
+        "label": "다우존스",
+        "value": "48,993.88 (-0.29%)",
+        "comment": "금융·에너지주 약세로 상대적 부진"
+      },
+      {
+        "label": "미 10년물 금리",
+        "value": "4.88% (-0.93%)",
+        "comment": "4.85% 지지선 테스트 및 매파 발언 주시"
+      },
+      {
+        "label": "WTI 원유",
+        "value": "77.20달러 (-3.27%)",
+        "comment": "우크라이나 휴전 진전에 따른 급락세"
+      },
+      {
+        "label": "VIX 변동성 지수",
+        "value": "23.25 (-11.43%)",
+        "comment": "공포 심리 완화 및 20선 하회 여부 관건"
+      },
+      {
+        "label": "달러 인덱스 (DXY)",
+        "value": "105.51 (-0.12%)",
+        "comment": "105선 중반 박스권 소폭 조정"
+      },
+      {
+        "label": "비트코인 (BTC)",
+        "value": "47,752.43달러 (+1.74%)",
+        "comment": "위험자산 심리 개선 속 48,000달러 돌파 시도"
+      }
+    ],
+    "portfolioNote": null
+  },
+  "contentMarkdown": "## PART 1 — 전날 시장 리캡\n\n12월 11일(금) 뉴욕 증시는 브로드컴 호실적에 따른 대형 기술주 반등과 국채금리 안정세에 힘입어 혼조세로 마감했습니다. S&P 500은 7,066.17(+0.29%), 나스닥은 23,587.96(+1.06%) 상승한 반면, 다우 지수는 48,993.88(-0.29%) 하락했습니다. 연준 위원들의 추가 금리 인상 발언에도 불구하고 유가 급락과 10년물 금리 하락이 지수 하단을 지지했습니다.\n\n**주요 동인**\n- 브로드컴(AVGO) 4분기 매출 354억 달러 달성 및 AI 가이던스 상향으로 나스닥 +1.06% 견인\n- 미 10년물 국채금리 4.88% 기록(-5bp) 및 WTI 원유 배럴당 77.20달러(-3.27%) 급락\n- 미 11월 비농업 고용 -6,000명 감소 및 실업률 4.0% 기록으로 경기 둔화 우려와 금리 하락 압력 공존\n- 연준 크리스토퍼 월러·리사 쿡 이사의 추가 금리 인상 시사 발언으로 금융 섹터 및 다우 지수 약세\n\n## PART 2 — 밤사이 이벤트 & 핵심 인물\n\n**도널드 트럼프 미국 대통령, 푸틴과 '홀리데이 휴전' 합의 및 3,404명 포로 교환 발표**\n도널드 트럼프 미국 대통령은 블라디미르 푸틴 러시아 대통령과의 통화를 통해 우크라이나 전쟁 관련 '홀리데이 휴전'과 3,404명 규모의 포로 교환에 합의했다고 발표했습니다. 지정학적 긴장 완화 기대감이 형성되며 국제유가(WTI)는 77.20달러로 3.27% 급락했고, 안전자산 선호가 완화되며 VIX 지수는 23.25로 11.43% 하락했습니다.\n\n**연준 매파 위원들의 추가 금리 인상 경고 및 백악관과의 갈등 고조**\n크리스토퍼 월러 연준 이사와 리사 쿡 이사가 잇따라 추가 금리 인상 필요성을 제기했습니다. 월러 이사는 트럼프 대통령의 금리 인하 요구 이메일을 읽고 즉시 삭제했다고 밝혔으며, 쿡 이사는 백악관 청문회를 '기습 공격'이라 규정하고 불참을 선언했습니다. 오스탄 굴스비 시카고 연은 총재 역시 AI 인프라 구축과 서비스 물가 상승세를 경고하며 고금리 장기화 우려를 자극했습니다.\n\n**브로드컴 호실적 주도 속 엔비디아(NVDA) 조사 논란 지속**\n브로드컴이 회계연도 4분기 매출 354억 달러를 발표하고 배당을 인상하며 기술주 전반의 투심을 개선했습니다. 반면 엔비디아는 분기 보고서(10-Q) 제출 지연과 칩 우회 수출 방지 정책 변경 여파로 트럼프 행정부의 젠슨 황 CEO 복귀 개입 의혹에 대한 조사가 확대되고 있습니다.\n\n**트럼프 사이버 보안 행정명령 서명 및 빅테크 보안 리스크 부각**\n트럼프 대통령은 각 주 정부를 겨냥한 AI 기반 사이버 공격 증가에 대응해 연방 차원의 사이버 보안 전면 검토를 명령했습니다. 마이크로소프트 창업자 빌 게이츠 역시 AI 확산에 따라 매주 대규모 사이버 공격이 발생할 수 있다고 경고하면서 사이버 보안 섹터가 방어적 대안으로 부각되고 있습니다.\n\n**도널드 트럼프** (미국 대통령) — 푸틴 러시아 대통령과 종전 논의 및 3,404명 포로 교환 합의를 발표하고, 사이버 보안 행정명령 서명\n영향: 지정학 리스크 완화 기대로 WTI 유가 3.27% 하락, VIX 지수 11.43% 하락 견인\n관련 자산: `WTI` · `USO` · `VIX`\n\n**크리스토퍼 월러** (Fed 이사) — 트럼프 대통령의 금리 인하 압박 이메일을 무시하며 연준의 독립성을 강조하고 추가 금리 인상 가능성 제기\n영향: 10년물 금리 하방 경직성 형성 및 지역은행(KRE) 등 금융주 투자심리 위축\n관련 자산: `TLT` · `KRE` · `XLF`\n\n**리사 쿡** (Fed 이사) — 백악관 청문회 참석을 거부하며 인플레이션 통제를 위해 추가 금리 인상이 필요함을 역설\n영향: 연준과 행정부 간 갈등 심화로 통화정책 불확실성 지속\n관련 자산: `DXY` · `TLT`\n\n**젠슨 황** (NVIDIA CEO) — 칩 우회 공급 차단 방침을 추진 중인 가운데 분기 보고서 지연 관련 정관계 조사 확산\n영향: 반도체 섹터 내 차별화 발생, 브로드컴 급등 속 엔비디아 밸류에이션 변동성 확대\n관련 자산: `NVDA` · `SMH` · `XLK`\n\n## PART 3 — 오늘의 방향성 확률\n\n📈 상승: 45%\n➡️ 횡보: 35%\n📉 하락: 20%\n\n- **상승**: 브로드컴의 354억 달러 호실적과 AI 가이던스 상향, 트럼프-푸틴의 휴전 합의로 인한 유가 급락 및 VIX 23.25 안착이 대형 기술주 중심의 반등 모멘텀을 형성하고 있습니다.\n- **횡보**: 11월 고용 지표 부진(-6천명)에 따른 경기 둔화 우려와 월러·쿡 이사의 추가 금리 인상 매파 발언이 맞물리며 지수 상단이 제한될 가능성이 높습니다.\n- **하락**: 연준과 행정부의 갈등 격화, 엔비디아 분기 보고서 지연 조사 확산이 위험자산 전반의 투심을 재차 위축시킬 경우 하락 전환할 수 있습니다.\n\n## PART 4 — 섹터 리더십\n\n**주도 섹터**\n- 사이버보안 (CIBR) — 트럼프 행정부의 연방 사이버 보안 전면 검토 명령과 빌 게이츠의 공격 경고로 200일선 이격률 +21.03%의 강한 모멘텀 유지.\n- 필수소비재 (XLP) — 극단적 공포 국면(F&G 24.5)에서 3개월 대비 S&P 대비 초과수익률 +13.72%p를 기록하며 방어적 자금 유입 지속.\n- 헬스케어 (XLV) — 금리 불확실성 속에서 200일선 대비 +10.81% 상회하며 3개월간 시장 대비 +14.66%p의 견고한 아웃퍼폼 흐름 기록.\n\n**약세 섹터**\n- 에너지 (XLE) — 우크라이나 휴전 협상 및 하원의 대이란 전쟁 억제 표결로 WTI가 배럴당 77.20달러(-3.27%)로 급락하며 200일선 이격 최하위권(0.3 백분위) 기록.\n- 지역은행 (KRE) — 월러·쿡 이사의 추가 금리 인상 발언과 RSI 19.7의 과매도 상태 속 연준의 상업은행 직원 제재 이슈로 투심 극도 위축.\n\n## PART 5 — 핵심 리스크\n\n- 🔴 **연준 주요 위원들의 기습 추가 금리 인상 경고** (높음)\n  월러와 쿡 이사가 인플레이션 경계를 이유로 추가 인상을 언급하면서 국채금리 재상승 및 밸류에이션 부담이 가중될 위험이 큽니다.\n- 🟠 **엔비디아 회계 보고서 지연 및 행정부 개입 의혹 조사** (중간)\n  엔비디아의 분기 10-Q 제출 지연과 칩 공급망 정책 변화가 AI 및 반도체 섹터 전반의 신뢰성 충격으로 번질 수 있습니다.\n- 🟠 **중동 해상 봉쇄 관련 지정학적 돌발 충돌** (중간)\n  미국의 대이란 해상 봉쇄 움직임이 테헤란의 반발을 유발해 급락한 유가가 재반등할 경우 스태그플레이션 우려가 자극될 수 있습니다.\n\n## PART 6 — 트레이드 아이디어\n\n🎯 **CIBR (사이버보안 ETF)** 롱\n진입: 68.50~69.20 | 목표: 74.50 | 손절: 66.80 | R/R: 1:2.4\n근거: 트럼프의 사이버 보안 행정명령과 엔터프라이즈 보안 지출 증대로 200일선 갭 백분위 69.9를 유지하며 섹터 수급 유입 중.\n\n🎯 **XLE (에너지 ETF)** 숏\n진입: 86.50~87.20 | 목표: 80.50 | 손절: 89.30 | R/R: 1:2.5\n근거: 우크라이나 포로 교환 및 휴전 합의로 WTI 77.20달러 급락(-3.27%), 200일선 이격 백분위 0.3으로 하향 압력 극대화.\n\n## PART 7 — 10초 마켓 대시보드\n\n- **S&P 500**: 7,066.17 (+0.29%) — 7,000선 안착 여부 및 반등 추세 확인\n- **나스닥**: 23,587.96 (+1.06%) — 브로드컴 호실적發 AI 모멘텀 주도\n- **다우존스**: 48,993.88 (-0.29%) — 금융·에너지주 약세로 상대적 부진\n- **미 10년물 금리**: 4.88% (-0.93%) — 4.85% 지지선 테스트 및 매파 발언 주시\n- **WTI 원유**: 77.20달러 (-3.27%) — 우크라이나 휴전 진전에 따른 급락세\n- **VIX 변동성 지수**: 23.25 (-11.43%) — 공포 심리 완화 및 20선 하회 여부 관건\n- **달러 인덱스 (DXY)**: 105.51 (-0.12%) — 105선 중반 박스권 소폭 조정\n- **비트코인 (BTC)**: 47,752.43달러 (+1.74%) — 위험자산 심리 개선 속 48,000달러 돌파 시도\n",
+  "market": {
+    "updatedAt": "2026-12-12T20:20:10+09:00",
+    "quotes": {
+      "S&P 500": {
+        "price": 7066.1699,
+        "change": 20.3799,
+        "changePercent": 0.2892
+      },
+      "NASDAQ": {
+        "price": 23587.9609,
+        "change": 248.0234,
+        "changePercent": 1.0627
+      },
+      "Dow Jones": {
+        "price": 48993.8789,
+        "change": -144.25,
+        "changePercent": -0.2936
+      },
+      "US 10Y Yield": {
+        "price": 4.883,
+        "change": -0.046,
+        "changePercent": -0.9333
+      },
+      "Dollar Index (DXY)": {
+        "price": 105.51,
+        "change": -0.124,
+        "changePercent": -0.1174
+      },
+      "Crude Oil (WTI)": {
+        "price": 77.2,
+        "change": -2.61,
+        "changePercent": -3.2703
+      },
+      "VIX": {
+        "price": 23.25,
+        "change": -3.0,
+        "changePercent": -11.4286
+      },
+      "Gold": {
+        "price": 3743.7,
+        "change": 71.2,
+        "changePercent": 1.9387
+      },
+      "EUR/USD": {
+        "price": 1.0762,
+        "change": -0.0001,
+        "changePercent": -0.0108
+      },
+      "BTC/USD": {
+        "price": 47752.4297,
+        "change": 818.4102,
+        "changePercent": 1.7437
+      },
+      "KOSPI": {
+        "price": 5064.3198,
+        "change": -306.3501,
+        "changePercent": -5.7041
+      },
+      "USD/KRW": {
+        "price": 1323.7,
+        "change": -4.41,
+        "changePercent": -0.3321
+      }
+    },
+    "sectors": {
+      "Technology": {
+        "symbol": "XLK",
+        "price": 156.07,
+        "changePercent": 1.85
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "price": 54.31,
+        "changePercent": -0.79
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "price": 58.82,
+        "changePercent": -4.82
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "price": 179.46,
+        "changePercent": -0.04
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "price": 163.53,
+        "changePercent": 0.83
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "price": 115.27,
+        "changePercent": 1.06
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "price": 89.28,
+        "changePercent": -0.69
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "price": 110.98,
+        "changePercent": 1.77
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "price": 49.86,
+        "changePercent": 0.22
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "price": 43.57,
+        "changePercent": 0.44
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "price": 41.81,
+        "changePercent": -2.63
+      }
+    },
+    "fearGreed": {
+      "score": 24.5,
+      "rating": "extreme fear",
+      "rating_ko": "extreme fear",
+      "color": "#eab308",
+      "previous_close": 24.1,
+      "previous_1week": 33.7,
+      "previous_1month": 35.9,
+      "timestamp": "2026-12-11T23:59:50+00:00"
+    },
+    "calendar": {
+      "economic": [],
+      "earnings": [],
+      "fomc": [
+        {
+          "start": "2026-10-27",
+          "end": "2026-10-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": true,
+          "isLive": false,
+          "daysUntil": -46
+        },
+        {
+          "start": "2026-12-08",
+          "end": "2026-12-09",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": true,
+          "isLive": false,
+          "daysUntil": -4
+        },
+        {
+          "start": "2027-01-26",
+          "end": "2027-01-27",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 45
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-17",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 94
+        },
+        {
+          "start": "2027-04-27",
+          "end": "2027-04-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 136
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-09",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 178
+        },
+        {
+          "start": "2027-07-27",
+          "end": "2027-07-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 227
+        }
+      ],
+      "indicators": [
+        {
+          "series": "CES0000000001",
+          "label": "비농업 고용 (Nonfarm Payrolls)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "level",
+          "value": 159209.0,
+          "prevValue": 159215.0,
+          "display": -6.0,
+          "displayUnit": "천명",
+          "isDelta": true,
+          "changeNote": "이전 159215 → 159209",
+          "direction": "down"
+        },
+        {
+          "series": "LNS14000000",
+          "label": "실업률 (Unemployment Rate)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "rate",
+          "value": 4.0,
+          "prevValue": 4.1,
+          "display": 4.0,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 4.1 → 4",
+          "direction": "down"
+        },
+        {
+          "series": "CUUR0000SA0",
+          "label": "소비자물가 CPI",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 336.04,
+          "prevValue": 337.511,
+          "display": -0.44,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 337.511 → 336.04",
+          "direction": "down"
+        },
+        {
+          "series": "CUUR0000SA0L1E",
+          "label": "근원 CPI (Core CPI)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 339.968,
+          "prevValue": 339.921,
+          "display": 0.01,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 339.921 → 339.968",
+          "direction": "up"
+        },
+        {
+          "series": "WPUFD4",
+          "label": "생산자물가 PPI",
+          "impact": "high",
+          "period": "2026 October",
+          "kind": "index",
+          "value": 160.248,
+          "prevValue": 159.535,
+          "display": 0.45,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 159.535 → 160.248",
+          "direction": "up"
+        },
+        {
+          "series": "PRS85006092",
+          "label": "비농업 생산성 (Nonfarm Productivity)",
+          "impact": "high",
+          "period": "2026 3rd Quarter",
+          "kind": "pct",
+          "value": 4.9,
+          "prevValue": 2.1,
+          "display": 4.9,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 2.1 → 4.9",
+          "direction": "up"
+        },
+        {
+          "series": "PRS85006112",
+          "label": "단위노동비용 (Unit Labor Costs)",
+          "impact": "medium",
+          "period": "2026 3rd Quarter",
+          "kind": "pct",
+          "value": -2.0,
+          "prevValue": 0.9,
+          "display": -2.0,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 0.9 → -2",
+          "direction": "down"
+        },
+        {
+          "series": "CES0500000003",
+          "label": "시간당 평균임금 (Avg Hourly Earnings)",
+          "impact": "medium",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 38.1,
+          "prevValue": 38.02,
+          "display": 0.21,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 38.02 → 38.1",
+          "direction": "up"
+        },
+        {
+          "series": "LNS11300000",
+          "label": "경제활동참가율 (Participation Rate)",
+          "impact": "medium",
+          "period": "2026 November",
+          "kind": "rate",
+          "value": 61.8,
+          "prevValue": 61.9,
+          "display": 61.8,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 61.9 → 61.8",
+          "direction": "down"
+        }
+      ]
+    },
+    "chartKeys": [
+      "btc_1d",
+      "btc_1mo",
+      "btc_5d",
+      "dow_1d",
+      "dow_1mo",
+      "dow_5d",
+      "dxy_1d",
+      "dxy_1mo",
+      "dxy_5d",
+      "eurusd_1d",
+      "eurusd_1mo",
+      "eurusd_5d",
+      "gold_1d",
+      "gold_1mo",
+      "gold_5d",
+      "kospi_1d",
+      "kospi_1mo",
+      "kospi_5d",
+      "nasdaq_1d",
+      "nasdaq_1mo",
+      "nasdaq_5d",
+      "sp500_1d",
+      "sp500_1mo",
+      "sp500_5d",
+      "us10y_1d",
+      "us10y_1mo",
+      "us10y_5d",
+      "usdkrw_1d",
+      "usdkrw_1mo",
+      "usdkrw_5d",
+      "vix_1d",
+      "vix_1mo",
+      "vix_5d",
+      "wti_1d",
+      "wti_1mo",
+      "wti_5d"
+    ],
+    "sectorHeat": {
+      "Technology": {
+        "symbol": "XLK",
+        "name": "Technology",
+        "group": "sector",
+        "gapPct": -9.48,
+        "gapPercentile": 1.0,
+        "rsi14": 41.2,
+        "rel3m": -7.94,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "name": "Financials",
+        "group": "sector",
+        "gapPct": 0.46,
+        "gapPercentile": 28.5,
+        "rsi14": 35.4,
+        "rel3m": 2.84,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "name": "Energy",
+        "group": "sector",
+        "gapPct": -1.67,
+        "gapPercentile": 0.3,
+        "rsi14": 32.3,
+        "rel3m": -1.04,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "name": "Healthcare",
+        "group": "sector",
+        "gapPct": 10.81,
+        "gapPercentile": 69.5,
+        "rsi14": 43.6,
+        "rel3m": 14.66,
+        "label": "warm",
+        "sampleDays": 302
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "group": "sector",
+        "gapPct": -5.03,
+        "gapPercentile": 3.0,
+        "rsi14": 44.6,
+        "rel3m": 3.76,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "name": "Cons. Discretionary",
+        "group": "sector",
+        "gapPct": 0.1,
+        "gapPercentile": 37.1,
+        "rsi14": 43.4,
+        "rel3m": 9.64,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "name": "Cons. Staples",
+        "group": "sector",
+        "gapPct": 5.55,
+        "gapPercentile": 75.8,
+        "rsi14": 43.4,
+        "rel3m": 13.72,
+        "label": "warm",
+        "sampleDays": 302
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "name": "Communication",
+        "group": "sector",
+        "gapPct": -0.12,
+        "gapPercentile": 46.0,
+        "rsi14": 57.7,
+        "rel3m": 4.03,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "name": "Materials",
+        "group": "sector",
+        "gapPct": -1.98,
+        "gapPercentile": 5.3,
+        "rsi14": 41.9,
+        "rel3m": 6.47,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "group": "sector",
+        "gapPct": 0.96,
+        "gapPercentile": 35.8,
+        "rsi14": 49.1,
+        "rel3m": 9.16,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "group": "sector",
+        "gapPct": -4.6,
+        "gapPercentile": 8.6,
+        "rsi14": 33.8,
+        "rel3m": 7.98,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "반도체": {
+        "symbol": "SMH",
+        "name": "반도체",
+        "group": "theme",
+        "gapPct": -18.99,
+        "gapPercentile": 2.0,
+        "rsi14": 42.5,
+        "rel3m": -13.87,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "소프트웨어": {
+        "symbol": "IGV",
+        "name": "소프트웨어",
+        "group": "theme",
+        "gapPct": 1.54,
+        "gapPercentile": 54.3,
+        "rsi14": 43.7,
+        "rel3m": -1.69,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "클라우드": {
+        "symbol": "SKYY",
+        "name": "클라우드",
+        "group": "theme",
+        "gapPct": 3.21,
+        "gapPercentile": 31.1,
+        "rsi14": 43.4,
+        "rel3m": -3.15,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "데이터센터 인프라": {
+        "symbol": "DTCR",
+        "name": "데이터센터 인프라",
+        "group": "theme",
+        "gapPct": -14.67,
+        "gapPercentile": 2.6,
+        "rsi14": 42.8,
+        "rel3m": -6.91,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "사이버보안": {
+        "symbol": "CIBR",
+        "name": "사이버보안",
+        "group": "theme",
+        "gapPct": 21.03,
+        "gapPercentile": 69.9,
+        "rsi14": 55.9,
+        "rel3m": 13.36,
+        "label": "warm",
+        "sampleDays": 302
+      },
+      "인터넷 플랫폼": {
+        "symbol": "FDN",
+        "name": "인터넷 플랫폼",
+        "group": "theme",
+        "gapPct": -2.67,
+        "gapPercentile": 20.9,
+        "rsi14": 47.5,
+        "rel3m": -3.05,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "AI": {
+        "symbol": "AIQ",
+        "name": "AI",
+        "group": "theme",
+        "gapPct": -6.72,
+        "gapPercentile": 3.0,
+        "rsi14": 44.7,
+        "rel3m": -5.4,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "바이오텍": {
+        "symbol": "XBI",
+        "name": "바이오텍",
+        "group": "theme",
+        "gapPct": 7.28,
+        "gapPercentile": 6.3,
+        "rsi14": 50.2,
+        "rel3m": 6.46,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "방산·항공우주": {
+        "symbol": "ITA",
+        "name": "방산·항공우주",
+        "group": "theme",
+        "gapPct": -2.33,
+        "gapPercentile": 22.2,
+        "rsi14": 57.4,
+        "rel3m": 8.88,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "지역은행": {
+        "symbol": "KRE",
+        "name": "지역은행",
+        "group": "theme",
+        "gapPct": -11.24,
+        "gapPercentile": 0.3,
+        "rsi14": 19.7,
+        "rel3m": -7.86,
+        "label": "cold",
+        "sampleDays": 302
+      },
+      "주택건설": {
+        "symbol": "ITB",
+        "name": "주택건설",
+        "group": "theme",
+        "gapPct": -2.1,
+        "gapPercentile": 45.7,
+        "rsi14": 45.2,
+        "rel3m": 9.81,
+        "label": "neutral",
+        "sampleDays": 302
+      },
+      "금광": {
+        "symbol": "GDX",
+        "name": "금광",
+        "group": "theme",
+        "gapPct": -9.58,
+        "gapPercentile": 17.9,
+        "rsi14": 47.6,
+        "rel3m": -8.96,
+        "label": "cool",
+        "sampleDays": 302
+      },
+      "우라늄·원자력": {
+        "symbol": "URA",
+        "name": "우라늄·원자력",
+        "group": "theme",
+        "gapPct": -34.29,
+        "gapPercentile": 3.0,
+        "rsi14": 39.8,
+        "rel3m": -24.78,
+        "label": "cold",
+        "sampleDays": 302
+      }
+    },
+    "sectorValuation": {
+      "Technology": {
+        "symbol": "XLK",
+        "name": "Technology",
+        "group": "sector",
+        "trailingPE": 24.01,
+        "priceToBook": 1.04,
+        "dividendYield": 0.0052,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "name": "Financials",
+        "group": "sector",
+        "trailingPE": 15.43,
+        "priceToBook": 1.6,
+        "dividendYield": 0.0145,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "name": "Energy",
+        "group": "sector",
+        "trailingPE": 12.97,
+        "priceToBook": 1.13,
+        "dividendYield": 0.0245,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "name": "Healthcare",
+        "group": "sector",
+        "trailingPE": 30.69,
+        "priceToBook": 1.41,
+        "dividendYield": 0.0139,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "group": "sector",
+        "trailingPE": 25.79,
+        "priceToBook": 1.66,
+        "dividendYield": 0.0113,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "name": "Cons. Discretionary",
+        "group": "sector",
+        "trailingPE": 24.1,
+        "priceToBook": 0.69,
+        "dividendYield": 0.0078,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "name": "Cons. Staples",
+        "group": "sector",
+        "trailingPE": 25.62,
+        "priceToBook": 1.31,
+        "dividendYield": 0.0241,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "name": "Communication",
+        "group": "sector",
+        "trailingPE": 16.04,
+        "priceToBook": null,
+        "dividendYield": 0.0126,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "name": "Materials",
+        "group": "sector",
+        "trailingPE": 22.59,
+        "priceToBook": 0.63,
+        "dividendYield": 0.0166,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "group": "sector",
+        "trailingPE": 30.43,
+        "priceToBook": null,
+        "dividendYield": 0.033,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "group": "sector",
+        "trailingPE": 17.39,
+        "priceToBook": 0.65,
+        "dividendYield": 0.0278,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "반도체": {
+        "symbol": "SMH",
+        "name": "반도체",
+        "group": "theme",
+        "trailingPE": 27.77,
+        "priceToBook": null,
+        "dividendYield": 0.0025,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "소프트웨어": {
+        "symbol": "IGV",
+        "name": "소프트웨어",
+        "group": "theme",
+        "trailingPE": 29.47,
+        "priceToBook": 0.24,
+        "dividendYield": 0.0002,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "클라우드": {
+        "symbol": "SKYY",
+        "name": "클라우드",
+        "group": "theme",
+        "trailingPE": 23.36,
+        "priceToBook": null,
+        "dividendYield": 0.0,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "데이터센터 인프라": {
+        "symbol": "DTCR",
+        "name": "데이터센터 인프라",
+        "group": "theme",
+        "trailingPE": 21.93,
+        "priceToBook": null,
+        "dividendYield": 0.0106,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "사이버보안": {
+        "symbol": "CIBR",
+        "name": "사이버보안",
+        "group": "theme",
+        "trailingPE": 31.49,
+        "priceToBook": null,
+        "dividendYield": 0.0039,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "인터넷 플랫폼": {
+        "symbol": "FDN",
+        "name": "인터넷 플랫폼",
+        "group": "theme",
+        "trailingPE": 22.01,
+        "priceToBook": null,
+        "dividendYield": 0.0,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "AI": {
+        "symbol": "AIQ",
+        "name": "AI",
+        "group": "theme",
+        "trailingPE": 19.47,
+        "priceToBook": null,
+        "dividendYield": 0.0008,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "바이오텍": {
+        "symbol": "XBI",
+        "name": "바이오텍",
+        "group": "theme",
+        "trailingPE": null,
+        "priceToBook": null,
+        "dividendYield": 0.0034,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "방산·항공우주": {
+        "symbol": "ITA",
+        "name": "방산·항공우주",
+        "group": "theme",
+        "trailingPE": 30.14,
+        "priceToBook": null,
+        "dividendYield": 0.0026,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "지역은행": {
+        "symbol": "KRE",
+        "name": "지역은행",
+        "group": "theme",
+        "trailingPE": 10.59,
+        "priceToBook": null,
+        "dividendYield": 0.0232,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "주택건설": {
+        "symbol": "ITB",
+        "name": "주택건설",
+        "group": "theme",
+        "trailingPE": 15.5,
+        "priceToBook": null,
+        "dividendYield": 0.0131,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "금광": {
+        "symbol": "GDX",
+        "name": "금광",
+        "group": "theme",
+        "trailingPE": 12.25,
+        "priceToBook": null,
+        "dividendYield": 0.0081,
+        "pePercentile": null,
+        "recordedDays": 34
+      },
+      "우라늄·원자력": {
+        "symbol": "URA",
+        "name": "우라늄·원자력",
+        "group": "theme",
+        "trailingPE": 18.24,
+        "priceToBook": null,
+        "dividendYield": 0.0698,
+        "pePercentile": null,
+        "recordedDays": 34
+      }
+    }
+  },
+  "topNews": [
+    {
+      "headline": "There’s No Derailing the AI Revolution - Here’s Why",
+      "source": "Yahoo Finance S&P 500",
+      "tier": 2,
+      "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss",
+      "time": "2026-12-12 10:14 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Major Economic Indicators Latest Numbers",
+      "source": "US Bureau of Labor Statistics",
+      "tier": 1,
+      "url": "https://www.bls.gov/bls/",
+      "time": "2026-12-11 15:01 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "time": "2026-12-11 16:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "time": "2026-12-11 19:52 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+      "source": "Yahoo Finance S&P 500",
+      "tier": 2,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?.tsrc=rss",
+      "time": "2026-12-11 22:50 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "source": "ECB",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "time": "2026-12-09 17:30 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "time": "2026-12-11 22:29 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "time": "2026-12-09 19:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "source": "Bank of Japan",
+      "tier": 1,
+      "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "time": "2026-12-11 05:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "time": "2026-12-09 19:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "source": "Bank of England",
+      "tier": 1,
+      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "time": "2026-12-11 10:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "time": "2026-12-11 20:23 UTC",
+      "category": "general"
+    }
+  ],
+  "translatedFrom": null
+}
