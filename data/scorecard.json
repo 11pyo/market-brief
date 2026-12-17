@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-16T18:34:40+09:00",
+  "updatedAt": "2026-12-17T10:52:52+09:00",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "briefingId": "2026-12-16-ko-bb122c",
+      "predicted": "down",
+      "probs": {
+        "up": 35,
+        "flat": 25,
+        "down": 40,
+        "rationaleUp": "오라클 및 테슬라 등 주요 기업의 호재와 PPI 물가 하락세가 증시 저가 매수세를 유입시킬 경우 상승 반전 가능.",
+        "rationaleFlat": "연준의 금리 경로에 대한 경계감과 주요 투자은행들의 내년 목표가 하향 조정 여파로 방향성을 탐색하며 좁은 구간에서 등락 반복.",
+        "rationaleDown": "스태그플레이션 우려 및 AI 밸류에이션 부담이 지속되는 가운데 대형 금융주의 약세와 VIX 상승(25.10)이 지수 하방 압력 가중."
+      },
+      "actual": "up",
+      "spxChangePercent": 1.1651,
+      "scoredAt": "2026-12-17T10:52:52+09:00",
+      "hit": false,
+      "brier": 0.645
+    },
     {
       "date": "2026-12-09",
       "briefingId": "2026-12-09-ko-800404",
@@ -434,8 +452,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.25,
-  "avgBrier": 0.7644,
-  "sampleSize": 24,
+  "hitRate": 0.24,
+  "avgBrier": 0.7596,
+  "sampleSize": 25,
   "sampleWindow": 30
 }
