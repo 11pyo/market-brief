@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-17T10:52:52+09:00",
+  "updatedAt": "2026-12-18T09:54:05+09:00",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "briefingId": "2026-12-17-ko-35ca7b",
+      "predicted": "up",
+      "probs": {
+        "up": 55,
+        "flat": 20,
+        "down": 25,
+        "rationaleUp": "전날 반도체 및 AI 섹터의 강한 반등 모멘텀이 이어지고, 백악관 AI 안전 협약 가입 등 우호적인 정책 뉴스가 매수세를 자극할 경우 추가 상승이 가능하다.",
+        "rationaleFlat": "10년물 국채 금리가 4.89% 수준에서 높은 경계감을 형성하고 있어 개장 전 관망세가 짙어질 수 있다.",
+        "rationaleDown": "연준의 긴축 장기화 우려와 은행주의 부진 등 구조적 리스크가 지수 상단을 제한할 경우 하방 압력을 받을 수 있다."
+      },
+      "actual": "up",
+      "spxChangePercent": 3.2526,
+      "scoredAt": "2026-12-18T09:54:05+09:00",
+      "hit": true,
+      "brier": 0.305
+    },
     {
       "date": "2026-12-16",
       "briefingId": "2026-12-16-ko-bb122c",
@@ -452,8 +470,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.24,
-  "avgBrier": 0.7596,
-  "sampleSize": 25,
+  "hitRate": 0.2692,
+  "avgBrier": 0.7421,
+  "sampleSize": 26,
   "sampleWindow": 30
 }
