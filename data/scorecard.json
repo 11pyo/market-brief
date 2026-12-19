@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-18T09:54:05+09:00",
+  "updatedAt": "2026-12-19T09:48:27+09:00",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "briefingId": "2026-12-18-ko-fc8f5f",
+      "predicted": "down",
+      "probs": {
+        "up": 35,
+        "flat": 25,
+        "down": 40,
+        "rationaleUp": "전일 엔비디아 및 AI 섹터의 강한 매수세가 이어질 경우 추가 상승 시도 가능.",
+        "rationaleFlat": "10년물 금리가 4.97%로 상승한 부담과 마이크론의 실적 가이던스 부진이 지수 상단을 팽팽하게 누르는 국면.",
+        "rationaleDown": "마이크론 시간외 하락 및 국채금리 5% 임계점 접근에 따른 차익실현 매물 출회 가능성."
+      },
+      "actual": "up",
+      "spxChangePercent": 1.435,
+      "scoredAt": "2026-12-19T09:48:27+09:00",
+      "hit": false,
+      "brier": 0.645
+    },
     {
       "date": "2026-12-17",
       "briefingId": "2026-12-17-ko-35ca7b",
@@ -470,8 +488,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2692,
-  "avgBrier": 0.7421,
-  "sampleSize": 26,
+  "hitRate": 0.2593,
+  "avgBrier": 0.7385,
+  "sampleSize": 27,
   "sampleWindow": 30
 }
