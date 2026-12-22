@@ -1,0 +1,1178 @@
+{
+  "id": "2026-12-22-ko-432fe7",
+  "date": "2026-12-22",
+  "lang": "ko",
+  "generatedAt": "2026-12-22T11:49:12+09:00",
+  "provider": "gemini",
+  "model": "gemini-3.7-flash",
+  "generationTimeMs": 37553,
+  "newsCount": 50,
+  "tierCounts": {
+    "t1": 28,
+    "t2": 16,
+    "t3": 6
+  },
+  "headline": "미 의회 대중 AI 수출 규제안 트럼프에 이송, 10년물 금리 5.01% 돌파 속 S&P 500 0.63% 상승",
+  "structured": {
+    "headline": "미 의회 대중 AI 수출 규제안 트럼프에 이송, 10년물 금리 5.01% 돌파 속 S&P 500 0.63% 상승",
+    "sessionRecap": {
+      "summary": "21일 뉴욕증시는 10년물 국채금리가 5.01%로 재진입하는 긴축적 환경 속에서도 기술주 모멘텀이 유입되며 4거래일 연속 상승 마감했습니다. S&P 500은 7,349.16(+0.63%), 나스닥은 25,017.28(+0.53%), 다우존스는 49,799.83(+0.41%)으로 거래를 마쳤습니다. 미 의회의 AI 수출 통제 법안 통과와 알파벳의 제미나이 헬륨 공개에 따른 빅테크 랠리가 반도체 차익실현 압력을 상쇄했습니다.",
+      "drivers": [
+        "미 국채 10년물 금리 5.01% 재돌파(+3bp) — 연말 거래량 축소 속 인플레이션 경계감 잔존",
+        "알파벳(GOOGL) '제미나이 헬륨' 호평 속 커뮤니케이션 서비스 섹터(XLC) 강세 주도",
+        "미 상·하원 대중 AI 칩 수출 통제 초당적 법안 가결 및 트럼프 대통령 이송",
+        "VIX 지수 17.00(-2.24%) 하락 마감 — 단기 증시 변동성 완화 흐름",
+        "금(Gold) 가격 온스당 3,631.50달러(-1.45%) 급락 — 금리 부담에 따른 안전자산 매물 출회"
+      ]
+    },
+    "overnight": "**미 의회, 대중 AI 반도체 수출 통제 패키지 가결 후 도널드 트럼프 대통령에게 이송**\n미국 하원은 상원에 이어 엔비디아의 중국 수출 논란에 대응한 초당적 인공지능(AI) 수출 통제 패키지 법안을 최종 통과시키고 도널드 트럼프 대통령에게 송부했습니다. 이에 따라 아시아 및 글로벌 반도체 하드웨어 공급망에 대한 불확실성이 재점화되며 관련 칩 메이커들의 투자 심리가 위축되고 있습니다.\n\n**연준(Fed), 대형 복합은행 추가 자본 규제 2027년 말까지 2026년 수준 유지 결정**\n미국 연방준비제도이사회는 가장 크고 복잡한 초대형 은행들에 대한 추가 자본 요건을 최종 규제 개정안이 발효될 때까지 2027년 12월 31일까지 현행(2026년) 수준으로 동결 유지한다고 공식 발표했습니다. 금융권에 대한 단기적 자본 확충 규제 부담을 덜어주며 대형 은행주 및 금융 섹터 전반에 규제 완화적 숨통을 틔웠습니다.\n\n**알파벳 신규 AI 모델 '제미나이 헬륨' 공개 호평에 빅테크 랠리 견인**\n구글 모회사 알파벳이 신규 고성능 AI 모델인 '제미나이 헬륨(Gemini Helium)' 및 제미나이 에이전트를 연이어 공개하며 시장의 찬사를 받았습니다. 하드웨어 수출 제재 우려 속에서도 클라우드 및 소프트웨어 기반 AI 서비스 수요 가속화가 입증되며 나스닥 상승 탄력을 유지시켰습니다.\n\n**일본 가타야마 재무상 국채 발행 억제 발언 및 한국 정부 2027년 성장률 3.9% 상향**\n가타야마 사쓰키 일본 재무상이 시장 신뢰 유지를 위해 차기 회계연도 신규 국채 발행을 엄격히 제한하겠다고 밝힌 가운데, 한국 기획재정부는 반도체 호조와 수출 파급을 근거로 2027년 경제성장률 전망을 종전 2.2%에서 3.9%로 1.7%p 대폭 상향 제시했습니다.",
+    "keyActors": [
+      {
+        "name": "도널드 트럼프",
+        "role": "미국 대통령",
+        "action": "상·하원을 통과한 대중국 첨단 AI 반도체 수출 규제 패키지 법안을 공식 이송받아 최종 서명 절차를 앞둠",
+        "impact": "대중 수출 익스포저가 큰 반도체 하드웨어 주가 억누르고 지정학적 통상 리스크 부각",
+        "assets": [
+          "NVDA",
+          "SMH",
+          "SOXX"
+        ]
+      },
+      {
+        "name": "젠슨 황",
+        "role": "엔비디아 CEO",
+        "action": "대중 칩 공급 관련 스캔들과 의회 조사 국면에서 반도체 규제 입법의 중심 배경으로 지목됨",
+        "impact": "엔비디아 밸류에이션 상단 제한 및 글로벌 반도체 장비·제조 밸류체인 전반에 센티먼트 악화 유발",
+        "assets": [
+          "NVDA",
+          "SMH"
+        ]
+      },
+      {
+        "name": "가타야마 사쓰키",
+        "role": "일본 재무상",
+        "action": "차기 회계연도 신규 국채 발행 규모를 엄격히 억제해 재정 규율과 금융시장 신뢰를 지키겠다고 공언",
+        "impact": "엔화 약세 저지 및 아시아 채권 시장 금리 변동성 자극",
+        "assets": [
+          "USD/JPY",
+          "FXY"
+        ]
+      }
+    ],
+    "direction": {
+      "up": 50,
+      "flat": 35,
+      "down": 15,
+      "rationaleUp": "알파벳 '제미나이 헬륨' 공개로 입증된 소프트웨어·플랫폼 중심의 AI 랠리 모멘텀과 연준의 대형은행 자본 규제 동결 호재.",
+      "rationaleFlat": "미 10년물 금리가 5.01%에 재안착하고 의회의 AI 칩 대중 수출 규제 패키지 이송에 따른 밸류에이션 부담이 상승폭 제한.",
+      "rationaleDown": "트럼프 행정부의 강경 규제 서명 시 반도체 공급망 차질 우려 심화 및 금리 5.0% 상단 고착에 따른 긴축 발작 가능성."
+    },
+    "sectorLeaders": [
+      {
+        "name": "사이버보안",
+        "etf": "CIBR",
+        "reason": "모멘텀 갭 백분위 96.7%로 강력한 매수세가 지속되며 클라우드·AI 보안 수요 집중에 힘입어 독보적 강세 유지."
+      },
+      {
+        "name": "커뮤니케이션 서비스",
+        "etf": "XLC",
+        "reason": "알파벳의 '제미나이 헬륨' 호평에 힘입어 플랫폼 대형주 중심으로 3개월 상대 수익률 +7.18%p 아웃퍼폼 전개."
+      },
+      {
+        "name": "소프트웨어",
+        "etf": "IGV",
+        "reason": "하드웨어 칩 규제 역풍을 피해 AI 서비스 및 애플리케이션 전환 수혜가 부각되며 모멘텀 백분위 76.7%로 안정적 상승세 유지."
+      }
+    ],
+    "sectorLaggards": [
+      {
+        "name": "반도체",
+        "etf": "SMH",
+        "reason": "미 의회의 대중 AI 수출 규제 법안 통과 및 젠슨 황 스캔들 여파로 200일선 갭 -11.62%, 백분위 7.3%로 침체."
+      },
+      {
+        "name": "지역은행",
+        "etf": "KRE",
+        "reason": "10년물 국채금리가 5.01%로 재상승하며 예금 조달 비용 압박 재부각, 200일선 갭 -13.01%로 섹터 최약세."
+      }
+    ],
+    "risks": [
+      {
+        "title": "미 10년물 국채금리 5.01% 안착 및 상향 압력",
+        "detail": "금리가 5.0% 선을 상회 고착화될 경우 고밸류에이션 기술주 및 주택·부동산 섹터의 할인율 부담이 급격히 가중됩니다.",
+        "severity": "high"
+      },
+      {
+        "title": "트럼프의 대중 AI 반도체 수출 통제 패키지 법안 최종 서명 리스크",
+        "detail": "중국 시장 매출 비중이 높은 반도체 제조사들의 실적 추정치 하향 조정과 공급망 재편 비용 증가를 초래합니다.",
+        "severity": "high"
+      },
+      {
+        "title": "금(Gold) 급락(-1.45%) 및 달러 인덱스 경계감",
+        "detail": "10년물 실질금리 상승으로 온스당 3,631.50달러까지 후퇴한 금 시세처럼 원자재 및 인플레이션 헤지 자산 전반의 변동성 확대.",
+        "severity": "medium"
+      }
+    ],
+    "trades": [
+      {
+        "asset": "CIBR (사이버보안 ETF)",
+        "side": "long",
+        "entry": "73.50~74.20",
+        "target": "78.50",
+        "stop": "71.80",
+        "rr": "1:2.5",
+        "rationale": "200DMA 갭 +32.51%(백분위 96.7%)로 시장 주도 섹터 지위 확고하며 AI 규제 노이즈에서 자유로운 소프트웨어 보안 수요 집중."
+      },
+      {
+        "asset": "SMH (반도체 ETF)",
+        "side": "short",
+        "entry": "238.00~241.00",
+        "target": "222.00",
+        "stop": "247.50",
+        "rr": "1:2.4",
+        "rationale": "의회 대중 AI 수출 통제 법안의 트럼프 이송과 RSI 53 수준에서의 매물벽, 200DMA 대비 -11.62% 역배열 압력 반영."
+      },
+      {
+        "asset": "XLC (커뮤니케이션 서비스 ETF)",
+        "side": "long",
+        "entry": "98.50~99.20",
+        "target": "104.00",
+        "stop": "96.80",
+        "rr": "1:2.3",
+        "rationale": "알파벳 제미나이 헬륨 호평 및 하드웨어 대비 차별화된 AI 서비스 수익화 부각으로 3개월 상대강도 우위 지속."
+      }
+    ],
+    "dashboard": [
+      {
+        "label": "S&P 500",
+        "value": "7,349.16 (+0.63%)",
+        "comment": "빅테크 실적 기대감에 4거래일 연속 상승, 7,300선 지지력 확보"
+      },
+      {
+        "label": "NASDAQ",
+        "value": "25,017.28 (+0.53%)",
+        "comment": "알파벳 AI 모델 호평에 힘입어 25,000선 탈환 안착"
+      },
+      {
+        "label": "미 10년물 금리",
+        "value": "5.01% (+3bp)",
+        "comment": "연말 유동성 축소 속 5.0% 심리적 저항선 상향 돌파 경계"
+      },
+      {
+        "label": "달러 인덱스 (DXY)",
+        "value": "106.26 (-0.09%)",
+        "comment": "인플레이션 지표 대기 속 106선 중반에서 제한적 혼조세"
+      },
+      {
+        "label": "VIX 지수",
+        "value": "17.00 (-2.24%)",
+        "comment": "단기 리스크 완화 반영하며 17선 아래로 진정 국면"
+      },
+      {
+        "label": "WTI 유가",
+        "value": "$81.51 (+0.17%)",
+        "comment": "81달러 선 소폭 반등하며 좁은 박스권 횡보 유지"
+      },
+      {
+        "label": "금 (Gold)",
+        "value": "$3,631.50 (-1.45%)",
+        "comment": "10년물 5%대 진입에 따른 실질금리 부담으로 50달러 이상 급락"
+      },
+      {
+        "label": "비트코인 (BTC)",
+        "value": "$45,440.39 (+1.09%)",
+        "comment": "기술주 센티먼트 개선에 연동되며 45,000달러 지지선 회복"
+      }
+    ],
+    "portfolioNote": null
+  },
+  "contentMarkdown": "## PART 1 — 전날 시장 리캡\n\n21일 뉴욕증시는 10년물 국채금리가 5.01%로 재진입하는 긴축적 환경 속에서도 기술주 모멘텀이 유입되며 4거래일 연속 상승 마감했습니다. S&P 500은 7,349.16(+0.63%), 나스닥은 25,017.28(+0.53%), 다우존스는 49,799.83(+0.41%)으로 거래를 마쳤습니다. 미 의회의 AI 수출 통제 법안 통과와 알파벳의 제미나이 헬륨 공개에 따른 빅테크 랠리가 반도체 차익실현 압력을 상쇄했습니다.\n\n**주요 동인**\n- 미 국채 10년물 금리 5.01% 재돌파(+3bp) — 연말 거래량 축소 속 인플레이션 경계감 잔존\n- 알파벳(GOOGL) '제미나이 헬륨' 호평 속 커뮤니케이션 서비스 섹터(XLC) 강세 주도\n- 미 상·하원 대중 AI 칩 수출 통제 초당적 법안 가결 및 트럼프 대통령 이송\n- VIX 지수 17.00(-2.24%) 하락 마감 — 단기 증시 변동성 완화 흐름\n- 금(Gold) 가격 온스당 3,631.50달러(-1.45%) 급락 — 금리 부담에 따른 안전자산 매물 출회\n\n## PART 2 — 밤사이 이벤트 & 핵심 인물\n\n**미 의회, 대중 AI 반도체 수출 통제 패키지 가결 후 도널드 트럼프 대통령에게 이송**\n미국 하원은 상원에 이어 엔비디아의 중국 수출 논란에 대응한 초당적 인공지능(AI) 수출 통제 패키지 법안을 최종 통과시키고 도널드 트럼프 대통령에게 송부했습니다. 이에 따라 아시아 및 글로벌 반도체 하드웨어 공급망에 대한 불확실성이 재점화되며 관련 칩 메이커들의 투자 심리가 위축되고 있습니다.\n\n**연준(Fed), 대형 복합은행 추가 자본 규제 2027년 말까지 2026년 수준 유지 결정**\n미국 연방준비제도이사회는 가장 크고 복잡한 초대형 은행들에 대한 추가 자본 요건을 최종 규제 개정안이 발효될 때까지 2027년 12월 31일까지 현행(2026년) 수준으로 동결 유지한다고 공식 발표했습니다. 금융권에 대한 단기적 자본 확충 규제 부담을 덜어주며 대형 은행주 및 금융 섹터 전반에 규제 완화적 숨통을 틔웠습니다.\n\n**알파벳 신규 AI 모델 '제미나이 헬륨' 공개 호평에 빅테크 랠리 견인**\n구글 모회사 알파벳이 신규 고성능 AI 모델인 '제미나이 헬륨(Gemini Helium)' 및 제미나이 에이전트를 연이어 공개하며 시장의 찬사를 받았습니다. 하드웨어 수출 제재 우려 속에서도 클라우드 및 소프트웨어 기반 AI 서비스 수요 가속화가 입증되며 나스닥 상승 탄력을 유지시켰습니다.\n\n**일본 가타야마 재무상 국채 발행 억제 발언 및 한국 정부 2027년 성장률 3.9% 상향**\n가타야마 사쓰키 일본 재무상이 시장 신뢰 유지를 위해 차기 회계연도 신규 국채 발행을 엄격히 제한하겠다고 밝힌 가운데, 한국 기획재정부는 반도체 호조와 수출 파급을 근거로 2027년 경제성장률 전망을 종전 2.2%에서 3.9%로 1.7%p 대폭 상향 제시했습니다.\n\n**도널드 트럼프** (미국 대통령) — 상·하원을 통과한 대중국 첨단 AI 반도체 수출 규제 패키지 법안을 공식 이송받아 최종 서명 절차를 앞둠\n영향: 대중 수출 익스포저가 큰 반도체 하드웨어 주가 억누르고 지정학적 통상 리스크 부각\n관련 자산: `NVDA` · `SMH` · `SOXX`\n\n**젠슨 황** (엔비디아 CEO) — 대중 칩 공급 관련 스캔들과 의회 조사 국면에서 반도체 규제 입법의 중심 배경으로 지목됨\n영향: 엔비디아 밸류에이션 상단 제한 및 글로벌 반도체 장비·제조 밸류체인 전반에 센티먼트 악화 유발\n관련 자산: `NVDA` · `SMH`\n\n**가타야마 사쓰키** (일본 재무상) — 차기 회계연도 신규 국채 발행 규모를 엄격히 억제해 재정 규율과 금융시장 신뢰를 지키겠다고 공언\n영향: 엔화 약세 저지 및 아시아 채권 시장 금리 변동성 자극\n관련 자산: `USD/JPY` · `FXY`\n\n## PART 3 — 오늘의 방향성 확률\n\n📈 상승: 50%\n➡️ 횡보: 35%\n📉 하락: 15%\n\n- **상승**: 알파벳 '제미나이 헬륨' 공개로 입증된 소프트웨어·플랫폼 중심의 AI 랠리 모멘텀과 연준의 대형은행 자본 규제 동결 호재.\n- **횡보**: 미 10년물 금리가 5.01%에 재안착하고 의회의 AI 칩 대중 수출 규제 패키지 이송에 따른 밸류에이션 부담이 상승폭 제한.\n- **하락**: 트럼프 행정부의 강경 규제 서명 시 반도체 공급망 차질 우려 심화 및 금리 5.0% 상단 고착에 따른 긴축 발작 가능성.\n\n## PART 4 — 섹터 리더십\n\n**주도 섹터**\n- 사이버보안 (CIBR) — 모멘텀 갭 백분위 96.7%로 강력한 매수세가 지속되며 클라우드·AI 보안 수요 집중에 힘입어 독보적 강세 유지.\n- 커뮤니케이션 서비스 (XLC) — 알파벳의 '제미나이 헬륨' 호평에 힘입어 플랫폼 대형주 중심으로 3개월 상대 수익률 +7.18%p 아웃퍼폼 전개.\n- 소프트웨어 (IGV) — 하드웨어 칩 규제 역풍을 피해 AI 서비스 및 애플리케이션 전환 수혜가 부각되며 모멘텀 백분위 76.7%로 안정적 상승세 유지.\n\n**약세 섹터**\n- 반도체 (SMH) — 미 의회의 대중 AI 수출 규제 법안 통과 및 젠슨 황 스캔들 여파로 200일선 갭 -11.62%, 백분위 7.3%로 침체.\n- 지역은행 (KRE) — 10년물 국채금리가 5.01%로 재상승하며 예금 조달 비용 압박 재부각, 200일선 갭 -13.01%로 섹터 최약세.\n\n## PART 5 — 핵심 리스크\n\n- 🔴 **미 10년물 국채금리 5.01% 안착 및 상향 압력** (높음)\n  금리가 5.0% 선을 상회 고착화될 경우 고밸류에이션 기술주 및 주택·부동산 섹터의 할인율 부담이 급격히 가중됩니다.\n- 🔴 **트럼프의 대중 AI 반도체 수출 통제 패키지 법안 최종 서명 리스크** (높음)\n  중국 시장 매출 비중이 높은 반도체 제조사들의 실적 추정치 하향 조정과 공급망 재편 비용 증가를 초래합니다.\n- 🟠 **금(Gold) 급락(-1.45%) 및 달러 인덱스 경계감** (중간)\n  10년물 실질금리 상승으로 온스당 3,631.50달러까지 후퇴한 금 시세처럼 원자재 및 인플레이션 헤지 자산 전반의 변동성 확대.\n\n## PART 6 — 트레이드 아이디어\n\n🎯 **CIBR (사이버보안 ETF)** 롱\n진입: 73.50~74.20 | 목표: 78.50 | 손절: 71.80 | R/R: 1:2.5\n근거: 200DMA 갭 +32.51%(백분위 96.7%)로 시장 주도 섹터 지위 확고하며 AI 규제 노이즈에서 자유로운 소프트웨어 보안 수요 집중.\n\n🎯 **SMH (반도체 ETF)** 숏\n진입: 238.00~241.00 | 목표: 222.00 | 손절: 247.50 | R/R: 1:2.4\n근거: 의회 대중 AI 수출 통제 법안의 트럼프 이송과 RSI 53 수준에서의 매물벽, 200DMA 대비 -11.62% 역배열 압력 반영.\n\n🎯 **XLC (커뮤니케이션 서비스 ETF)** 롱\n진입: 98.50~99.20 | 목표: 104.00 | 손절: 96.80 | R/R: 1:2.3\n근거: 알파벳 제미나이 헬륨 호평 및 하드웨어 대비 차별화된 AI 서비스 수익화 부각으로 3개월 상대강도 우위 지속.\n\n## PART 7 — 10초 마켓 대시보드\n\n- **S&P 500**: 7,349.16 (+0.63%) — 빅테크 실적 기대감에 4거래일 연속 상승, 7,300선 지지력 확보\n- **NASDAQ**: 25,017.28 (+0.53%) — 알파벳 AI 모델 호평에 힘입어 25,000선 탈환 안착\n- **미 10년물 금리**: 5.01% (+3bp) — 연말 유동성 축소 속 5.0% 심리적 저항선 상향 돌파 경계\n- **달러 인덱스 (DXY)**: 106.26 (-0.09%) — 인플레이션 지표 대기 속 106선 중반에서 제한적 혼조세\n- **VIX 지수**: 17.00 (-2.24%) — 단기 리스크 완화 반영하며 17선 아래로 진정 국면\n- **WTI 유가**: $81.51 (+0.17%) — 81달러 선 소폭 반등하며 좁은 박스권 횡보 유지\n- **금 (Gold)**: $3,631.50 (-1.45%) — 10년물 5%대 진입에 따른 실질금리 부담으로 50달러 이상 급락\n- **비트코인 (BTC)**: $45,440.39 (+1.09%) — 기술주 센티먼트 개선에 연동되며 45,000달러 지지선 회복\n",
+  "market": {
+    "updatedAt": "2026-12-22T11:48:29+09:00",
+    "quotes": {
+      "S&P 500": {
+        "price": 7349.1602,
+        "change": 46.3203,
+        "changePercent": 0.6343
+      },
+      "NASDAQ": {
+        "price": 25017.2832,
+        "change": 131.5352,
+        "changePercent": 0.5286
+      },
+      "Dow Jones": {
+        "price": 49799.8281,
+        "change": 204.1562,
+        "changePercent": 0.4116
+      },
+      "US 10Y Yield": {
+        "price": 5.01,
+        "change": 0.031,
+        "changePercent": 0.6226
+      },
+      "Dollar Index (DXY)": {
+        "price": 106.259,
+        "change": -0.095,
+        "changePercent": -0.0893
+      },
+      "Crude Oil (WTI)": {
+        "price": 81.51,
+        "change": 0.14,
+        "changePercent": 0.1721
+      },
+      "VIX": {
+        "price": 17.0,
+        "change": -0.39,
+        "changePercent": -2.2427
+      },
+      "Gold": {
+        "price": 3631.5,
+        "change": -53.6001,
+        "changePercent": -1.4545
+      },
+      "EUR/USD": {
+        "price": 1.0692,
+        "change": -0.0015,
+        "changePercent": -0.139
+      },
+      "BTC/USD": {
+        "price": 45440.3906,
+        "change": 488.3125,
+        "changePercent": 1.0863
+      },
+      "KOSPI": {
+        "price": 5194.52,
+        "change": -87.4702,
+        "changePercent": -1.656
+      },
+      "USD/KRW": {
+        "price": 1338.08,
+        "change": 5.72,
+        "changePercent": 0.4293
+      }
+    },
+    "sectors": {
+      "Technology": {
+        "symbol": "XLK",
+        "price": 168.59,
+        "changePercent": -0.07
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "price": 54.95,
+        "changePercent": -0.16
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "price": 60.55,
+        "changePercent": 0.83
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "price": 178.06,
+        "changePercent": 0.03
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "price": 166.75,
+        "changePercent": 0.3
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "price": 117.54,
+        "changePercent": -0.2
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "price": 87.26,
+        "changePercent": -2.12
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "price": 115.23,
+        "changePercent": 1.09
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "price": 48.85,
+        "changePercent": -0.61
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "price": 43.94,
+        "changePercent": -0.81
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "price": 42.84,
+        "changePercent": -0.26
+      }
+    },
+    "fearGreed": {
+      "score": 40.1,
+      "rating": "fear",
+      "rating_ko": "fear",
+      "color": "#eab308",
+      "previous_close": 38.6,
+      "previous_1week": 25.8,
+      "previous_1month": 18.6,
+      "timestamp": "2026-12-21T23:59:53+00:00"
+    },
+    "calendar": {
+      "economic": [],
+      "earnings": [],
+      "fomc": [
+        {
+          "start": "2026-12-08",
+          "end": "2026-12-09",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": true,
+          "isLive": false,
+          "daysUntil": -14
+        },
+        {
+          "start": "2027-01-26",
+          "end": "2027-01-27",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 35
+        },
+        {
+          "start": "2027-03-16",
+          "end": "2027-03-17",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 84
+        },
+        {
+          "start": "2027-04-27",
+          "end": "2027-04-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 126
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-09",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 168
+        },
+        {
+          "start": "2027-07-27",
+          "end": "2027-07-28",
+          "label": "FOMC 정례회의",
+          "hasSEP": false,
+          "impact": "high",
+          "note": "성명서 + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 217
+        },
+        {
+          "start": "2027-09-14",
+          "end": "2027-09-15",
+          "label": "FOMC 정례회의",
+          "hasSEP": true,
+          "impact": "high",
+          "note": "성명서 + 점도표(SEP) + 파월 기자회견",
+          "isPast": false,
+          "isLive": false,
+          "daysUntil": 266
+        }
+      ],
+      "indicators": [
+        {
+          "series": "CES0000000001",
+          "label": "비농업 고용 (Nonfarm Payrolls)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "level",
+          "value": 159209.0,
+          "prevValue": 159215.0,
+          "display": -6.0,
+          "displayUnit": "천명",
+          "isDelta": true,
+          "changeNote": "이전 159215 → 159209",
+          "direction": "down"
+        },
+        {
+          "series": "LNS14000000",
+          "label": "실업률 (Unemployment Rate)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "rate",
+          "value": 4.0,
+          "prevValue": 4.1,
+          "display": 4.0,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 4.1 → 4",
+          "direction": "down"
+        },
+        {
+          "series": "CUUR0000SA0",
+          "label": "소비자물가 CPI",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 336.04,
+          "prevValue": 337.511,
+          "display": -0.44,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 337.511 → 336.04",
+          "direction": "down"
+        },
+        {
+          "series": "CUUR0000SA0L1E",
+          "label": "근원 CPI (Core CPI)",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 339.968,
+          "prevValue": 339.921,
+          "display": 0.01,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 339.921 → 339.968",
+          "direction": "up"
+        },
+        {
+          "series": "WPUFD4",
+          "label": "생산자물가 PPI",
+          "impact": "high",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 159.184,
+          "prevValue": 159.923,
+          "display": -0.46,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 159.923 → 159.184",
+          "direction": "down"
+        },
+        {
+          "series": "PRS85006092",
+          "label": "비농업 생산성 (Nonfarm Productivity)",
+          "impact": "high",
+          "period": "2026 3rd Quarter",
+          "kind": "pct",
+          "value": 4.9,
+          "prevValue": 2.1,
+          "display": 4.9,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 2.1 → 4.9",
+          "direction": "up"
+        },
+        {
+          "series": "PRS85006112",
+          "label": "단위노동비용 (Unit Labor Costs)",
+          "impact": "medium",
+          "period": "2026 3rd Quarter",
+          "kind": "pct",
+          "value": -2.0,
+          "prevValue": 0.9,
+          "display": -2.0,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 0.9 → -2",
+          "direction": "down"
+        },
+        {
+          "series": "CES0500000003",
+          "label": "시간당 평균임금 (Avg Hourly Earnings)",
+          "impact": "medium",
+          "period": "2026 November",
+          "kind": "index",
+          "value": 38.1,
+          "prevValue": 38.02,
+          "display": 0.21,
+          "displayUnit": "%",
+          "isDelta": true,
+          "changeNote": "이전 38.02 → 38.1",
+          "direction": "up"
+        },
+        {
+          "series": "LNS11300000",
+          "label": "경제활동참가율 (Participation Rate)",
+          "impact": "medium",
+          "period": "2026 November",
+          "kind": "rate",
+          "value": 61.8,
+          "prevValue": 61.9,
+          "display": 61.8,
+          "displayUnit": "%",
+          "isDelta": false,
+          "changeNote": "이전 61.9 → 61.8",
+          "direction": "down"
+        }
+      ]
+    },
+    "chartKeys": [
+      "btc_1d",
+      "btc_1mo",
+      "btc_5d",
+      "dow_1d",
+      "dow_1mo",
+      "dow_5d",
+      "dxy_1d",
+      "dxy_1mo",
+      "dxy_5d",
+      "eurusd_1d",
+      "eurusd_1mo",
+      "eurusd_5d",
+      "gold_1d",
+      "gold_1mo",
+      "gold_5d",
+      "kospi_1d",
+      "kospi_1mo",
+      "kospi_5d",
+      "nasdaq_1d",
+      "nasdaq_1mo",
+      "nasdaq_5d",
+      "sp500_1d",
+      "sp500_1mo",
+      "sp500_5d",
+      "us10y_1d",
+      "us10y_1mo",
+      "us10y_5d",
+      "usdkrw_1d",
+      "usdkrw_1mo",
+      "usdkrw_5d",
+      "vix_1d",
+      "vix_1mo",
+      "vix_5d",
+      "wti_1d",
+      "wti_1mo",
+      "wti_5d"
+    ],
+    "sectorHeat": {
+      "Technology": {
+        "symbol": "XLK",
+        "name": "Technology",
+        "group": "sector",
+        "gapPct": -2.45,
+        "gapPercentile": 10.3,
+        "rsi14": 55.5,
+        "rel3m": -8.62,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "name": "Financials",
+        "group": "sector",
+        "gapPct": 1.85,
+        "gapPercentile": 36.5,
+        "rsi14": 47.6,
+        "rel3m": 6.02,
+        "label": "neutral",
+        "sampleDays": 301
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "name": "Energy",
+        "group": "sector",
+        "gapPct": 1.73,
+        "gapPercentile": 5.6,
+        "rsi14": 48.6,
+        "rel3m": 4.01,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "name": "Healthcare",
+        "group": "sector",
+        "gapPct": 9.92,
+        "gapPercentile": 56.8,
+        "rsi14": 45.1,
+        "rel3m": 10.58,
+        "label": "neutral",
+        "sampleDays": 301
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "group": "sector",
+        "gapPct": -2.67,
+        "gapPercentile": 9.6,
+        "rsi14": 53.3,
+        "rel3m": 3.61,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "name": "Cons. Discretionary",
+        "group": "sector",
+        "gapPct": 2.29,
+        "gapPercentile": 62.8,
+        "rsi14": 52.8,
+        "rel3m": 10.23,
+        "label": "neutral",
+        "sampleDays": 301
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "name": "Cons. Staples",
+        "group": "sector",
+        "gapPct": 4.11,
+        "gapPercentile": 54.8,
+        "rsi14": 41.4,
+        "rel3m": 11.89,
+        "label": "neutral",
+        "sampleDays": 301
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "name": "Communication",
+        "group": "sector",
+        "gapPct": 4.21,
+        "gapPercentile": 66.8,
+        "rsi14": 65.5,
+        "rel3m": 7.18,
+        "label": "warm",
+        "sampleDays": 301
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "name": "Materials",
+        "group": "sector",
+        "gapPct": -3.02,
+        "gapPercentile": 2.7,
+        "rsi14": 43.3,
+        "rel3m": 2.82,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "group": "sector",
+        "gapPct": 2.71,
+        "gapPercentile": 51.5,
+        "rsi14": 58.5,
+        "rel3m": 9.75,
+        "label": "neutral",
+        "sampleDays": 301
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "group": "sector",
+        "gapPct": -1.19,
+        "gapPercentile": 23.3,
+        "rsi14": 51.2,
+        "rel3m": 11.92,
+        "label": "cool",
+        "sampleDays": 301
+      },
+      "반도체": {
+        "symbol": "SMH",
+        "name": "반도체",
+        "group": "theme",
+        "gapPct": -11.62,
+        "gapPercentile": 7.3,
+        "rsi14": 53.0,
+        "rel3m": -17.74,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "소프트웨어": {
+        "symbol": "IGV",
+        "name": "소프트웨어",
+        "group": "theme",
+        "gapPct": 8.89,
+        "gapPercentile": 76.7,
+        "rsi14": 59.6,
+        "rel3m": 3.35,
+        "label": "warm",
+        "sampleDays": 301
+      },
+      "클라우드": {
+        "symbol": "SKYY",
+        "name": "클라우드",
+        "group": "theme",
+        "gapPct": 13.29,
+        "gapPercentile": 71.1,
+        "rsi14": 61.4,
+        "rel3m": 1.83,
+        "label": "warm",
+        "sampleDays": 301
+      },
+      "데이터센터 인프라": {
+        "symbol": "DTCR",
+        "name": "데이터센터 인프라",
+        "group": "theme",
+        "gapPct": -8.38,
+        "gapPercentile": 9.3,
+        "rsi14": 58.7,
+        "rel3m": -7.6,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "사이버보안": {
+        "symbol": "CIBR",
+        "name": "사이버보안",
+        "group": "theme",
+        "gapPct": 32.51,
+        "gapPercentile": 96.7,
+        "rsi14": 69.4,
+        "rel3m": 20.46,
+        "label": "hot",
+        "sampleDays": 301
+      },
+      "인터넷 플랫폼": {
+        "symbol": "FDN",
+        "name": "인터넷 플랫폼",
+        "group": "theme",
+        "gapPct": 4.7,
+        "gapPercentile": 65.8,
+        "rsi14": 65.1,
+        "rel3m": 1.87,
+        "label": "warm",
+        "sampleDays": 301
+      },
+      "AI": {
+        "symbol": "AIQ",
+        "name": "AI",
+        "group": "theme",
+        "gapPct": -0.14,
+        "gapPercentile": 13.3,
+        "rsi14": 58.8,
+        "rel3m": -5.38,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "바이오텍": {
+        "symbol": "XBI",
+        "name": "바이오텍",
+        "group": "theme",
+        "gapPct": 7.8,
+        "gapPercentile": 8.6,
+        "rsi14": 52.5,
+        "rel3m": 3.03,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "방산·항공우주": {
+        "symbol": "ITA",
+        "name": "방산·항공우주",
+        "group": "theme",
+        "gapPct": -0.06,
+        "gapPercentile": 27.2,
+        "rsi14": 60.3,
+        "rel3m": 10.17,
+        "label": "cool",
+        "sampleDays": 301
+      },
+      "지역은행": {
+        "symbol": "KRE",
+        "name": "지역은행",
+        "group": "theme",
+        "gapPct": -13.01,
+        "gapPercentile": 1.0,
+        "rsi14": 23.8,
+        "rel3m": -8.72,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "주택건설": {
+        "symbol": "ITB",
+        "name": "주택건설",
+        "group": "theme",
+        "gapPct": -10.25,
+        "gapPercentile": 11.0,
+        "rsi14": 31.6,
+        "rel3m": -2.91,
+        "label": "cold",
+        "sampleDays": 301
+      },
+      "금광": {
+        "symbol": "GDX",
+        "name": "금광",
+        "group": "theme",
+        "gapPct": -10.44,
+        "gapPercentile": 16.9,
+        "rsi14": 46.3,
+        "rel3m": -15.65,
+        "label": "cool",
+        "sampleDays": 301
+      },
+      "우라늄·원자력": {
+        "symbol": "URA",
+        "name": "우라늄·원자력",
+        "group": "theme",
+        "gapPct": -29.53,
+        "gapPercentile": 10.3,
+        "rsi14": 49.7,
+        "rel3m": -25.47,
+        "label": "cold",
+        "sampleDays": 301
+      }
+    },
+    "sectorValuation": {
+      "Technology": {
+        "symbol": "XLK",
+        "name": "Technology",
+        "group": "sector",
+        "trailingPE": 25.94,
+        "priceToBook": 1.13,
+        "dividendYield": 0.0052,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "name": "Financials",
+        "group": "sector",
+        "trailingPE": 15.61,
+        "priceToBook": 1.62,
+        "dividendYield": 0.0145,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "name": "Energy",
+        "group": "sector",
+        "trailingPE": 13.35,
+        "priceToBook": 1.16,
+        "dividendYield": 0.0245,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "name": "Healthcare",
+        "group": "sector",
+        "trailingPE": 30.45,
+        "priceToBook": 1.4,
+        "dividendYield": 0.0139,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "name": "Industrials",
+        "group": "sector",
+        "trailingPE": 26.3,
+        "priceToBook": 1.69,
+        "dividendYield": 0.0113,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Cons. Discretionary": {
+        "symbol": "XLY",
+        "name": "Cons. Discretionary",
+        "group": "sector",
+        "trailingPE": 24.58,
+        "priceToBook": 0.7,
+        "dividendYield": 0.0078,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Cons. Staples": {
+        "symbol": "XLP",
+        "name": "Cons. Staples",
+        "group": "sector",
+        "trailingPE": 25.04,
+        "priceToBook": 1.28,
+        "dividendYield": 0.0241,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Communication": {
+        "symbol": "XLC",
+        "name": "Communication",
+        "group": "sector",
+        "trailingPE": 16.65,
+        "priceToBook": null,
+        "dividendYield": 0.0126,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "name": "Materials",
+        "group": "sector",
+        "trailingPE": 22.13,
+        "priceToBook": 0.62,
+        "dividendYield": 0.0166,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "name": "Real Estate",
+        "group": "sector",
+        "trailingPE": 30.69,
+        "priceToBook": null,
+        "dividendYield": 0.033,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "name": "Utilities",
+        "group": "sector",
+        "trailingPE": 17.82,
+        "priceToBook": 0.67,
+        "dividendYield": 0.0278,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "반도체": {
+        "symbol": "SMH",
+        "name": "반도체",
+        "group": "theme",
+        "trailingPE": 30.29,
+        "priceToBook": null,
+        "dividendYield": 0.0025,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "소프트웨어": {
+        "symbol": "IGV",
+        "name": "소프트웨어",
+        "group": "theme",
+        "trailingPE": 31.75,
+        "priceToBook": 0.26,
+        "dividendYield": 0.0002,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "클라우드": {
+        "symbol": "SKYY",
+        "name": "클라우드",
+        "group": "theme",
+        "trailingPE": 25.87,
+        "priceToBook": null,
+        "dividendYield": 0.0,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "데이터센터 인프라": {
+        "symbol": "DTCR",
+        "name": "데이터센터 인프라",
+        "group": "theme",
+        "trailingPE": 23.52,
+        "priceToBook": null,
+        "dividendYield": 0.0106,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "사이버보안": {
+        "symbol": "CIBR",
+        "name": "사이버보안",
+        "group": "theme",
+        "trailingPE": 35.03,
+        "priceToBook": null,
+        "dividendYield": 0.0039,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "인터넷 플랫폼": {
+        "symbol": "FDN",
+        "name": "인터넷 플랫폼",
+        "group": "theme",
+        "trailingPE": 23.75,
+        "priceToBook": null,
+        "dividendYield": 0.0,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "AI": {
+        "symbol": "AIQ",
+        "name": "AI",
+        "group": "theme",
+        "trailingPE": 20.92,
+        "priceToBook": null,
+        "dividendYield": 0.0008,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "바이오텍": {
+        "symbol": "XBI",
+        "name": "바이오텍",
+        "group": "theme",
+        "trailingPE": null,
+        "priceToBook": null,
+        "dividendYield": 0.0034,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "방산·항공우주": {
+        "symbol": "ITA",
+        "name": "방산·항공우주",
+        "group": "theme",
+        "trailingPE": 30.68,
+        "priceToBook": null,
+        "dividendYield": 0.0026,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "지역은행": {
+        "symbol": "KRE",
+        "name": "지역은행",
+        "group": "theme",
+        "trailingPE": 10.27,
+        "priceToBook": null,
+        "dividendYield": 0.0232,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "주택건설": {
+        "symbol": "ITB",
+        "name": "주택건설",
+        "group": "theme",
+        "trailingPE": 14.1,
+        "priceToBook": null,
+        "dividendYield": 0.0131,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "금광": {
+        "symbol": "GDX",
+        "name": "금광",
+        "group": "theme",
+        "trailingPE": 11.88,
+        "priceToBook": null,
+        "dividendYield": 0.0081,
+        "pePercentile": null,
+        "recordedDays": 39
+      },
+      "우라늄·원자력": {
+        "symbol": "URA",
+        "name": "우라늄·원자력",
+        "group": "theme",
+        "trailingPE": 19.25,
+        "priceToBook": null,
+        "dividendYield": 0.0698,
+        "pePercentile": null,
+        "recordedDays": 39
+      }
+    }
+  },
+  "topNews": [
+    {
+      "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "source": "Yahoo Finance S&P 500",
+      "tier": 2,
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+      "time": "2026-12-22 00:17 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "time": "2026-12-21 21:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "time": "2026-12-21 22:08 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "time": "2026-12-17 20:30 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "source": "ECB",
+      "tier": 1,
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "time": "2026-12-21 11:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Bank of Japan Accounts (December 20)",
+      "source": "Bank of Japan",
+      "tier": 1,
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "time": "2026-12-22 01:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Major Economic Indicators Latest Numbers",
+      "source": "US Bureau of Labor Statistics",
+      "tier": 1,
+      "url": "https://www.bls.gov/bls/",
+      "time": "2026-12-18 15:02 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+      "source": "Yahoo Finance S&P 500",
+      "tier": 2,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
+      "time": "2026-12-21 22:20 UTC",
+      "category": "general"
+    },
+    {
+      "headline": "China PBOC likely to set yuan midpoint at 6.7026 per dollar: estimate",
+      "source": "FinancialJuice",
+      "tier": 3,
+      "url": "https://www.financialjuice.com/News/9903840/China-PBOC-likely-to-set-yuan-midpoint-at-67026-per-dollar-estimate.aspx?xy=rss",
+      "time": "2026-12-22 00:17 UTC",
+      "category": "wire"
+    },
+    {
+      "headline": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "time": "2026-12-17 16:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "Federal Reserve",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "time": "2026-12-17 16:00 UTC",
+      "category": "official"
+    },
+    {
+      "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve Monetary Policy",
+      "tier": 1,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "time": "2026-12-09 19:00 UTC",
+      "category": "official"
+    }
+  ],
+  "translatedFrom": null
+}
