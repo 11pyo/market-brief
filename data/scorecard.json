@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-23T10:33:42+09:00",
+  "updatedAt": "2026-12-24T10:40:18+09:00",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "briefingId": "2026-12-23-ko-a02842",
+      "predicted": "down",
+      "probs": {
+        "up": 30,
+        "flat": 20,
+        "down": 50,
+        "rationaleUp": "개장 전 선물 지수가 소폭 반등세를 보이고 PCE 물가 발표를 앞둔 저가 매수세가 유입될 경우 제한적인 상승 시도 가능.",
+        "rationaleFlat": "AI 칩 규제 리스크와 주말 앞둔 관망세가 팽팽히 맞서며 지수가 좁은 횡보세를 보일 가능성.",
+        "rationaleDown": "엔비디아 신용등급 강등 여파와 의회의 AI 칩 수출 규제법 통과로 인한 기술주 투자 심리 악화가 지속될 경우 추가 하락 압력 발생."
+      },
+      "actual": "up",
+      "spxChangePercent": 0.8551,
+      "scoredAt": "2026-12-24T10:40:18+09:00",
+      "hit": false,
+      "brier": 0.78
+    },
     {
       "date": "2026-12-22",
       "briefingId": "2026-12-22-ko-432fe7",
@@ -506,8 +524,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.25,
-  "avgBrier": 0.7512,
-  "sampleSize": 28,
+  "hitRate": 0.2414,
+  "avgBrier": 0.7522,
+  "sampleSize": 29,
   "sampleWindow": 30
 }
