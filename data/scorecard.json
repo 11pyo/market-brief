@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-24T10:40:18+09:00",
+  "updatedAt": "2026-12-25T10:32:00+09:00",
   "entries": [
+    {
+      "date": "2026-12-24",
+      "briefingId": "2026-12-24-ko-1921c6",
+      "predicted": "up",
+      "probs": {
+        "up": 55,
+        "flat": 20,
+        "down": 25,
+        "rationaleUp": "미·중 무역 휴전 연장과 엔비디아 등 기술주 중심의 연말 매수세 유입이 지수상승을 견인할 확률이 높다.",
+        "rationaleFlat": "추가 경제 지표 대기 및 연말 저조한 거래량 속에서 관망세가 짙어질 수 있다.",
+        "rationaleDown": "국채 금리 5% 상회에 따른 밸류에이션 부담과 스티키한 인플레이션 우려가 지수 하방 압력으로 작용할 가능성이 있다."
+      },
+      "actual": "up",
+      "spxChangePercent": 0.7155,
+      "scoredAt": "2026-12-25T10:32:00+09:00",
+      "hit": true,
+      "brier": 0.305
+    },
     {
       "date": "2026-12-23",
       "briefingId": "2026-12-23-ko-a02842",
@@ -524,8 +542,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2414,
-  "avgBrier": 0.7522,
-  "sampleSize": 29,
+  "hitRate": 0.2667,
+  "avgBrier": 0.7373,
+  "sampleSize": 30,
   "sampleWindow": 30
 }
