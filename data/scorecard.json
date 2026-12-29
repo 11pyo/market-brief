@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-25T10:32:00+09:00",
+  "updatedAt": "2026-12-29T12:54:15+09:00",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "briefingId": "2026-12-25-ko-2e12f5",
+      "predicted": "up",
+      "probs": {
+        "up": 55,
+        "flat": 25,
+        "down": 20,
+        "rationaleUp": "연말 랠리 기대감 지속 및 반도체·AI 관련 투자 모멘텀 유입",
+        "rationaleFlat": "휴일 전후 거래량 감소 및 추가 경제 지표 발표 부재로 인한 관망세",
+        "rationaleDown": "국채 금리 5% 상회에 따른 밸류에이션 부담 및 인플레이션 압박 지속"
+      },
+      "actual": "flat",
+      "spxChangePercent": -0.1609,
+      "scoredAt": "2026-12-29T12:54:15+09:00",
+      "hit": false,
+      "brier": 0.905
+    },
     {
       "date": "2026-12-24",
       "briefingId": "2026-12-24-ko-1921c6",
@@ -542,8 +560,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2667,
-  "avgBrier": 0.7373,
+  "hitRate": 0.2333,
+  "avgBrier": 0.7548,
   "sampleSize": 30,
   "sampleWindow": 30
 }
