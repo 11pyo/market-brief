@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-31T10:49:58+09:00",
+  "updatedAt": "2027-01-01T10:59:25+09:00",
   "entries": [
+    {
+      "date": "2026-12-31",
+      "briefingId": "2026-12-31-ko-b03640",
+      "predicted": "down",
+      "probs": {
+        "up": 20,
+        "flat": 30,
+        "down": 50,
+        "rationaleUp": "톰 리 등 전략가들의 낙관적 2027년 전망이 저가 매수세를 유입시킬 경우 반등 가능성 존재.",
+        "rationaleFlat": "연말 거래량 감소와 연준의 매파적 의사록 소화 과정에서 시장이 방향성을 탐색하며 횡보할 가능성.",
+        "rationaleDown": "연준의 긴축 의지 확인과 AI 보안 및 중동 지정학적 리스크가 투자자들의 위험 회피 심리를 자극하여 추가 하락 유도."
+      },
+      "actual": "down",
+      "spxChangePercent": -0.899,
+      "scoredAt": "2027-01-01T10:59:25+09:00",
+      "hit": true,
+      "brier": 0.38
+    },
     {
       "date": "2026-12-30",
       "briefingId": "2026-12-30-ko-604d61",
@@ -596,8 +614,8 @@
       "brier": 0.38
     }
   ],
-  "hitRate": 0.2667,
-  "avgBrier": 0.7427,
+  "hitRate": 0.3,
+  "avgBrier": 0.7332,
   "sampleSize": 30,
   "sampleWindow": 30
 }
