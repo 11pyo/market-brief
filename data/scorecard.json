@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2027-01-01T10:59:25+09:00",
+  "updatedAt": "2027-01-02T11:07:44+09:00",
   "entries": [
+    {
+      "date": "2027-01-01",
+      "briefingId": "2027-01-01-ko-f057f0",
+      "predicted": "down",
+      "probs": {
+        "up": 25,
+        "flat": 30,
+        "down": 45,
+        "rationaleUp": "12월 반도체 수출 호조 및 AI 인프라 투자 모멘텀이 저가 매수세를 유입시킬 경우.",
+        "rationaleFlat": "연초 거래일 관망세 속에서 5%를 웃도는 국채 금리 부담과 방향성 탐색이 팽팽히 맞설 경우.",
+        "rationaleDown": "도널드 트럼프의 대외 관세 압박과 이란발 지정학적 리스크가 실물 경제 및 증시 심리를 지속해서 압박할 경우."
+      },
+      "actual": "down",
+      "spxChangePercent": -0.899,
+      "scoredAt": "2027-01-02T11:07:44+09:00",
+      "hit": true,
+      "brier": 0.455
+    },
     {
       "date": "2026-12-31",
       "briefingId": "2026-12-31-ko-b03640",
@@ -615,7 +633,7 @@
     }
   ],
   "hitRate": 0.3,
-  "avgBrier": 0.7332,
+  "avgBrier": 0.7382,
   "sampleSize": 30,
   "sampleWindow": 30
 }
